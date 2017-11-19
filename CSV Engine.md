@@ -24,3 +24,6 @@ If you are successful, the plugin will generate simple CSV data files like the o
 ***Important!***  
 Each data file should contain only one data element. In other words, each item that you plan to chart should have its own unique data source.
 
+| Sample CSV Data |
+|---|
+| ![Configuration](img/img_csvData.png) |
