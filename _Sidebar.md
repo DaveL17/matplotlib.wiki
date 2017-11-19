@@ -1,7 +1,7 @@
 [home](https://github.com/DaveL17/matplotlib/wiki)  
 [actions](https://github.com/DaveL17/matplotlib/wiki/actions)  
 [configuration](https://github.com/DaveL17/matplotlib/wiki/configuration)  
-[CSV Engine](https://github.com/DaveL17/matplotlib/wiki/csv_engine)  
+[csv engine](https://github.com/DaveL17/matplotlib/wiki/csv_engine)  
 [devices](https://github.com/DaveL17/matplotlib/wiki/devices)  
 [features and bugs](https://github.com/DaveL17/matplotlib/wiki/features_and_bugs)  
 [frequently asked questions](https://github.com/DaveL17/matplotlib/wiki/frequently_asked_questions)  
