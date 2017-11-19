@@ -1,6 +1,6 @@
 Presently, the plugin contains functionality for several charting system devices including:
 
-- [[CSV Engine|CSV-Engine]]
+- [CSV Engine](CSV-Engine)
 - Bar Charts
 - Calendar graphics
 - Line Charts
