@@ -6,6 +6,7 @@
 [features and bugs](https://github.com/DaveL17/matplotlib/wiki/features_and_bugs)  
 [installation](https://github.com/DaveL17/matplotlib/wiki/installation)  
 [menu items](https://github.com/DaveL17/matplotlib/wiki/menu_items)  
+[sample charts](https://github.com/DaveL17/matplotlib/wiki/sample_charts)  
 [scripting](https://github.com/DaveL17/matplotlib/wiki/scripting)  
 [style sheets](https://github.com/DaveL17/matplotlib/wiki/style_sheets)  
 [triggers](https://github.com/DaveL17/matplotlib/wiki/triggers)  
