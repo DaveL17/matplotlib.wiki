@@ -1,0 +1,1 @@
+![alt text](img/img_chart_10_day_forecast.png)
