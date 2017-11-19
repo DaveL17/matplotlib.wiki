@@ -1,5 +1,5 @@
-| Plugin Configuration Dialog  |
-|------|
+| Plugin Configuration Dialog |
+|---|
 | ![Configuration](img/img_pluginConfigDialog.png) |
 
 - *Save Data Files To*  
