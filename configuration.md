@@ -1,3 +1,7 @@
+| Plugin Configuration Dialog  |
+|------|
+| ![Configuration](img/img_pluginCOnfigDialog.png) |
+
 - *Save Data Files To*  
 This is where the plugin will look for data to chart. The plugin can plot your CSV data or if you choose, the plugin can create CSV data files for you (more on the data in a bit). The specified folder must be visible to the server at all times.
 
