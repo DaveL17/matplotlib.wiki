@@ -1,4 +1,4 @@
-Presently, the plugin contains functionality for several charting system devices including:
+Presently, the plugin contains functionality for several charting devices including:
 
 - [CSV Engine](#csv-engine)
 - [Bar Charts](#bar-charts)
