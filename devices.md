@@ -1,6 +1,6 @@
 Presently, the plugin contains functionality for several charting system devices including:
 
-- [CSV Engine](CSV-Engine)
+- [CSV-Engine](#CSV-Engine)
 - Bar Charts
 - Calendar graphics
 - Line Charts
@@ -8,9 +8,9 @@ Presently, the plugin contains functionality for several charting system devices
 - Multiline Text Graphics
 - Polar Charts
 - Scatter Charts
-- [[Weather Forecast Charts|Weather-Forecast-Charts]]
+- [Weather Forecast Charts](#Weather-Forecast-Charts)
 
-### CSV-Engine
+# CSV Engine
 
 CSV Data - Once you set and save your overall plugin settings, the next thing that you might want to do is generate some data for your charts. This is done using the plugin's built-in CSV Data Engine device type. To establish your CSV Engine, create a new Indigo Device, select Matplotlib as the device type and CSV Engine as the device model.
 
@@ -148,7 +148,7 @@ Custom line segments allow you to add extra lines to a chart. Custom line segmen
     - *Line Style*  
 Click on the line style dropdown list to specify the type of line that you would like for your custom line segment.
 
-### Weather Forecast Charts
+# Weather Forecast Charts
 - *Other Chart Types* 
 Beyond the standard line chart type, there are other chart device types.
 
@@ -171,4 +171,3 @@ Some fields require a valid value or the value 'None'. For example, a custom wid
 
 ***Important!***  
 Note that any changes made to the settings for a particular charting device will not be reflected in your charts until the plugin refreshes them at the next refresh point. If you would like to see your changes reflected immediately, please select "Redraw Charts Now" from the plugin menu.
-
