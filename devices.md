@@ -12,6 +12,10 @@ Presently, the plugin contains functionality for several charting devices includ
 Your First Plot  
 Once you have some data to chart, it's time to create your first plot. Plots are built using Matplotlib Plugin Charting Devices, and each plot is managed by its own device instance. Create a new device and enter the configuration dialog. Most of these settings are available on multiple chart types and generally behave in the same way. For illustration, here are the settings for the line chart type.
 
+| Sample Device Configuration |
+|---|
+| ![Device Configuration](img/img_chartLine.png) |
+
 - *Output Filename*  
 Here, we just enter the full name of the chart--something like: chart_illumination.png. You shouldn't include a path, that is set in the main plugin configuration dialog.
 
