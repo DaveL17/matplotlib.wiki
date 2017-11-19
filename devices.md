@@ -1,13 +1,13 @@
 Presently, the plugin contains functionality for several charting system devices including:
 
-- [CSV-Engine](#csv-engine)
-- Bar Charts
-- Calendar graphics
-- Line Charts
-- Matplotlib Parameters
-- Multiline Text Graphics
-- Polar Charts
-- Scatter Charts
+- [CSV Engine](#csv-engine)
+- [Bar Charts](#bar-charts)
+- [Calendar graphics](#calendar-graphics)
+- [Line Charts](#line-charts)
+- [Matplotlib Parameters](#matplotlib-parameters)
+- [Multiline Text Graphics](#multiline-text)
+- [Polar Charts](#polar-charts)
+- [Scatter Charts](#scatter-charts)
 - [Weather Forecast Charts](#weather-forecast-charts)
 
 ### CSV Engine
@@ -147,24 +147,33 @@ Custom line segments allow you to add extra lines to a chart. Custom line segmen
     - *Line Style*  
 Click on the line style dropdown list to specify the type of line that you would like for your custom line segment.
 
-### Weather Forecast Charts
-- *Other Chart Types* 
-Beyond the standard line chart type, there are other chart device types.
-
-    - *10 Day Forecast Chart*
-These charts are designed to work directly (and only) with WUnderground Plugin 10 Day Forecast devices (see below).
-
-    - *24 Hour Forecast Chart*
-These charts are designed to work directly (and only) with WUnderground Plugin 24 Hour Forecast devices.
-
-    - *Bar Chart*
+### Bar Charts
 Bar chart devices are like line charts, except the data points are charted with typical bars. These chart types are typically better for plots with fewer observations.
 
-    - *Calendar*
+### Calendar Graphics
 Calendar devices are used to create images that represent a typical calendar month for display on control pages.
 
-    - *Polar*
+### Line Charts
+placeholder
+
+### Matplotlib Parameters
+The Matplotlib Parameters Device a special device type which is not used for generating charts. It is used as a repository that holds the initial matplotlibrc configuration settings so that you can see at a glance the initial parameters that the plugin uses before any customizations are applied. There are no settings or configurations for the Matplotlib Parameters device.
+
+### Multiline Text
+placeholder
+
+### Polar Charts
 Polar charts are used to plot directional data like wind. The charts are capable of plotting both speed and direction on the same chart.
+
+### Scatter Charts
+placeholder
+
+### Weather Forecast Charts
+- *10 Day Forecast Chart*  
+These charts are designed to work directly (and only) with WUnderground Plugin 10 Day Forecast devices (see below).
+
+- *24 Hour Forecast Chart*  
+These charts are designed to work directly (and only) with WUnderground Plugin 24 Hour Forecast devices.
 
 Some fields require a valid value or the value 'None'. For example, a custom width value must either be a valid value in pixels or None. A blank will cause an error. If there's a problem, the plugin will try to fix the error for you. Other things can be blank -- like a title -- because entering 'None' will generate a title 'None'.
 
