@@ -1,2 +1,2 @@
-This is the triggers wiki page.
+There are currently no triggers associated with the Matplotlib plugin.
 
