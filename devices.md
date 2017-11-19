@@ -10,8 +10,7 @@ Presently, the plugin contains functionality for several charting system devices
 - Scatter Charts
 - [Weather Forecast Charts](#Weather-Forecast-Charts)
 
-# CSV Engine
-
+### CSV Engine
 CSV Data - Once you set and save your overall plugin settings, the next thing that you might want to do is generate some data for your charts. This is done using the plugin's built-in CSV Data Engine device type. To establish your CSV Engine, create a new Indigo Device, select Matplotlib as the device type and CSV Engine as the device model.
 
 For each data element, you must add three things: a title, a device (or variable) ID, and a device state (or variable value).
@@ -148,7 +147,7 @@ Custom line segments allow you to add extra lines to a chart. Custom line segmen
     - *Line Style*  
 Click on the line style dropdown list to specify the type of line that you would like for your custom line segment.
 
-# Weather Forecast Charts
+### Weather Forecast Charts
 - *Other Chart Types* 
 Beyond the standard line chart type, there are other chart device types.
 
