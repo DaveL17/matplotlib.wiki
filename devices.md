@@ -1,6 +1,6 @@
 Presently, the plugin contains functionality for several charting system devices including:
 
-- [[CSV Engine|### CSV-Engine]]
+- [[CSV Engine|CSV-Engine]]
 - Bar Charts
 - Calendar graphics
 - Line Charts
@@ -8,7 +8,7 @@ Presently, the plugin contains functionality for several charting system devices
 - Multiline Text Graphics
 - Polar Charts
 - Scatter Charts
-- [[Weather Forecast Charts|### Weather-Forecast-Charts]]
+- [[Weather Forecast Charts|Weather-Forecast-Charts]]
 
 ### CSV-Engine
 
