@@ -5,5 +5,6 @@
 [installation](https://github.com/DaveL17/matplotlib/wiki/devices)  
 [menu items](https://github.com/DaveL17/matplotlib/wiki/menu_items)  
 [scripting](https://github.com/DaveL17/matplotlib/wiki/scripting)  
+[style sheets](https://github.com/DaveL17/matplotlib/wiki/style_sheets)  
 [triggers](https://github.com/DaveL17/matplotlib/wiki/triggers)  
 
