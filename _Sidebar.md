@@ -1,4 +1,4 @@
-this is the custom sidebar.
+This is the custom sidebar.
 
 
 [home](https://github.com/DaveL17/matplotlib/wiki)  
