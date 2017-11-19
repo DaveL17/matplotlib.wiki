@@ -1,6 +1,6 @@
 Presently, the plugin contains functionality for several charting system devices including:
 
-- [CSV-Engine](#CSV-Engine)
+- [CSV-Engine](#csv-engine)
 - Bar Charts
 - Calendar graphics
 - Line Charts
@@ -8,7 +8,7 @@ Presently, the plugin contains functionality for several charting system devices
 - Multiline Text Graphics
 - Polar Charts
 - Scatter Charts
-- [Weather Forecast Charts](#Weather-Forecast-Charts)
+- [Weather Forecast Charts](#weather-forecast-charts)
 
 ### CSV Engine
 CSV Data - Once you set and save your overall plugin settings, the next thing that you might want to do is generate some data for your charts. This is done using the plugin's built-in CSV Data Engine device type. To establish your CSV Engine, create a new Indigo Device, select Matplotlib as the device type and CSV Engine as the device model.
