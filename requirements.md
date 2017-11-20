@@ -8,4 +8,5 @@ versions of the resources listed below,
 | Matplotlib | tested as compatible with v1.3.1 (although older versions *may* work.) |
 | Python | tested as compatible with v2.7 (although older versions *may* work.) |
 | Numpy Version | tested as compatible with v1.8.0rc1 (although older versions *may* work.) |
-| Internet | the plugin does not require Internet access to function; however, certain features -- such as the plugin update checker -- will only function with Internet access.
+| Internet | the plugin does not require Internet access to function; however, certain features -- such as the plugin update checker -- 
+             will only function with Internet access.
