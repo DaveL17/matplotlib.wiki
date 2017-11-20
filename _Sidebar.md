@@ -1,5 +1,6 @@
 [home](https://github.com/DaveL17/matplotlib/wiki)  
 [actions](https://github.com/DaveL17/matplotlib/wiki/actions)  
+[advanced settings](https://github.com/DaveL17/matplotlib/wiki/advanced_settings)  
 [bug reports](https://github.com/DaveL17/matplotlib/wiki/features_and_bugs)  
 [configuration](https://github.com/DaveL17/matplotlib/wiki/configuration)  
 [csv engine](https://github.com/DaveL17/matplotlib/wiki/csv_engine)  
