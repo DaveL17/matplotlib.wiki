@@ -27,21 +27,16 @@ need one value which is used for length and width. There are two size
 settings for rectangular charts to allow for multiple sizes to be used. 
 Size 1 will be used as the "default" and you can override with size 2 in 
 the device preferences. This second setting (size 2 can also be used for 
-an additional size for square charts; simply set height and width to the 
+an additional size for square charts); simply set height and width to the 
 same value. Rectangular and square charts also have a setting to override 
 system-wide dimension settings on a device by device basis. The minimum 
 size value is 75 pixels, but that limit can be reduced in a future update 
 if there is demand for smaller chart objects.
 
 - *Chart Properties*  
-These control the look and feel of all of your charts. A note about colors. 
-You can use the standard palette of colors or--if you enable the feature in 
-advanced settings--you can select "Custom". if you select "Custom", a new 
-field will appear for you to enter your custom color. These values are HTML 
-color values (see the image above for an example) or standard color names 
-(like Blue or Green). There is also an additional color option for the 
-chart background and the cart canvas which allows these values to be 
-transparent.
+These control the look and feel of your charts. Settings here will apply
+to all charts unless they are overridden by individual chart device 
+settings.
 
 - *Debugging*  
 The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 
