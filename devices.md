@@ -10,30 +10,57 @@ Presently, the plugin contains functionality for several charting devices includ
 - [Weather Forecast Charts](#weather-forecast-charts)
 
 Your First Plot  
-Once you have some data to chart, it's time to create your first plot. Plots are built using Matplotlib Plugin Charting Devices, and each plot is managed by its own device instance. Create a new device and enter the configuration dialog. Most of these settings are available on multiple chart types and generally behave in the same way. For illustration, here are the settings for the line chart type.
+Once you have some data to chart, it's time to create your first plot. 
+Plots are built using Matplotlib Plugin Charting Devices, and each plot 
+is managed by its own device instance. Create a new device and enter the 
+configuration dialog. Most of these settings are available on multiple 
+chart types and generally behave in the same way. For illustration, here 
+are the settings for the line chart type.
 
 | Sample Device Configuration |
 |---|
 | ![Device Configuration](img/img_chartLine.png) |
 
 - *Output Filename*  
-Here, we just enter the full name of the chart--something like: chart_illumination.png. You shouldn't include a path, that is set in the main plugin configuration dialog.
+Here, we just enter the full name of the chart--something like: 
+chart_illumination.png. You shouldn't include a path, that is set in the 
+main plugin configuration dialog.
 
 - *Chart Controls*
     - *Use Size 2?*  
-Sometimes, you might want the size of your chart to be different than the standard size (larger or smaller than the standard chart width specified in the plugin preferences). To force the chart to be drawn with Size 2, check this box (this size is set in the plugin preferences.
+Sometimes, you might want the size of your chart to be different than the 
+standard size (larger or smaller than the standard chart width specified 
+in the plugin preferences). To force the chart to be drawn with Size 2, 
+check this box (this size is set in the plugin preferences.
 
     - *Custom Size?*  
-Sometimes, you might want a special size for your chart that doesn't conform to either the standard size or the extra wide size. Use these fields to specify a one-off size for this chart. If values are entered here, they will override all other size settings. If you later change your mind, set the value to 'None'. Note that if you leave the setting blank, the plugin will attempt to fix the setting for you. Also note that it is not necessary to set both values. You can choose to set only height or width and leave the other as None.
+Sometimes, you might want a special size for your chart that doesn't 
+conform to either the standard size or the extra wide size. Use these 
+fields to specify a one-off size for this chart. If values are entered 
+here, they will override all other size settings. If you later change 
+your mind, set the value to 'None'. Note that if you leave the setting 
+blank, the plugin will attempt to fix the setting for you. Also note that 
+it is not necessary to set both values. You can choose to set only height 
+or width and leave the other as None.
 
     - *Custom Font Size?*  
-It is sometimes necessary to make adjustments to your charts when they are going to be viewed on retina and non-retina displays. Fonts are especially sensitive to size depending on the target display. Setting a custom font size can help manage the difference. It is often best to create a chart device for your preferred display, duplicate it, and then adjust the font settings for the other display resolution.
+It is sometimes necessary to make adjustments to your charts when they 
+are going to be viewed on retina and non-retina displays. Fonts are 
+especially sensitive to size depending on the target display. Setting a 
+custom font size can help manage the difference. It is often best to 
+create a chart device for your preferred display, duplicate it, and then 
+adjust the font settings for the other display resolution.
 
     - *Legend?*  
-Check this box to include a legend in your chart. Note that if you also have X Axis labels (see below) the axis label will be suppressed when the legend is turned on (both would try to vie for the same real estate.
+Check this box to include a legend in your chart. Note that if you also 
+have X Axis labels (see below) the axis label will be suppressed when the 
+legend is turned on (both would try to vie for the same real estate.
 
     - *Title*  
-your chart title can be any valid string (including unicode characters). If you would prefer not to have a title associated with your chart, leave the field blank. If you enter 'None', your chart will literally have None as its title.
+your chart title can be any valid string (including unicode characters). 
+If you would prefer not to have a title associated with your chart, leave 
+the field blank. If you enter 'None', your chart will literally have None 
+as its title.
 
 - *Axis Controls*  
 the axis controls area contains settings for the X and Y axes.
@@ -42,121 +69,205 @@ the axis controls area contains settings for the X and Y axes.
 controls that affect the horizontal X axis:
 
     - *Grid*
-the grid control specifies whether a vertical grid will be applied to the chart. If enabled, a vertical line will be charted at every major tick. Note that the style of grid line is established within the plugin preferences dialog.
+the grid control specifies whether a vertical grid will be applied to the 
+chart. If enabled, a vertical line will be charted at every major tick. 
+Note that the style of grid line is established within the plugin 
+preferences dialog.
 
     - *Label*
-the axis title control specifies the label that will be applied to the X axis. Note that if the chart's legend has been enabled (see above) the label entered here will be suppressed (both will fight for the same real estate).
+the axis title control specifies the label that will be applied to the X 
+axis. Note that if the chart's legend has been enabled (see above) the 
+label entered here will be suppressed (both will fight for the same real 
+estate).
 
     - *Format*
-the format control specifies the format of the label that will be applied to the major tick marks along the X axis. Choose the label that makes the most sense for your particular case.
+the format control specifies the format of the label that will be applied 
+to the major tick marks along the X axis. Choose the label that makes the 
+most sense for your particular case.
 
     - *Scale*
-the scale control specifies how often a major tick mark will be placed on your chart. For example, if you choose one tick per day (Every Day) a new tick mark will be placed at the start of a new day.
+the scale control specifies how often a major tick mark will be placed on 
+your chart. For example, if you choose one tick per day (Every Day) a new 
+tick mark will be placed at the start of a new day.
 
 - *Y Axis Controls*  
 controls that affect the vertical Y axis:
 
     - *Grid*  
-the grid control specifies whether a horizontal grid will be applied to the chart. If enabled, a horizontal line will be charted at every major tick. Note that the style of grid line is established within the plugin preferences dialog.
+the grid control specifies whether a horizontal grid will be applied to 
+the chart. If enabled, a horizontal line will be charted at every major 
+tick. Note that the style of grid line is established within the plugin 
+preferences dialog.
 
     - *Label*  
-the axis title control specifies the label that will be applied to the Y axis.
+the axis title control specifies the label that will be applied to the Y 
+axis.
 
     - *Min*  
-the axis min control will limit the lower boundary of the Y axis. If None is specified, the plugin will manage the lower boundary automatically.
+the axis min control will limit the lower boundary of the Y axis. If None 
+is specified, the plugin will manage the lower boundary automatically.
 
     - *Max*  
-the axis max control will limit the upper boundary of the Y axis. If None is specified, the plugin will manage the upper boundary automatically.
+the axis max control will limit the upper boundary of the Y axis. If None 
+is specified, the plugin will manage the upper boundary automatically.
 
     - *Mirror*  
-if this setting is enabled, the left-side Y axis tick labels (the values) will be mirrored on the Y2 axis.
+if this setting is enabled, the left-side Y axis tick labels (the values) 
+will be mirrored on the Y2 axis.
 
     - *Precision*  
-the precision control will affect the precision of the values placed along the Y axis.
+the precision control will affect the precision of the values placed along 
+the Y axis.
 
     - *Tick Labels*  
-the tick labels setting will control the labels used for the tick marks on the Y axis. Whatever you enter here will be applied to the tick marks (in order, starting from the bottom). In order to use custom tick labels, you must also use custom tick locations. If you don't specify anything in the tick locations field, the custom tick labels field will be ignored.
+the tick labels setting will control the labels used for the tick marks on 
+the Y axis. Whatever you enter here will be applied to the tick marks (in 
+order, starting from the bottom). In order to use custom tick labels, you 
+must also use custom tick locations. If you don't specify anything in the 
+tick locations field, the custom tick labels field will be ignored.
 
     - *Tick Locations*  
-the tick locations setting will control the placement of the tick marks on the Y axis. For example, if you were charting wind direction, matplotlib might automatically place tick marks every 50 degrees. While accurate, it's not particularly helpful or visually appealing. Therefore, with this setting you could choose to only place tick marks at 0, 90, 180, 270, 360 degrees. The plugin will then only plot tick marks at these values. If you do not specify custom tick locations, matplotlib will do its best to place them for you.
+the tick locations setting will control the placement of the tick marks 
+on the Y axis. For example, if you were charting wind direction, 
+matplotlib might automatically place tick marks every 50 degrees. While 
+accurate, it's not particularly helpful or visually appealing. Therefore, 
+with this setting you could choose to only place tick marks at 0, 90, 180, 
+270, 360 degrees. The plugin will then only plot tick marks at these 
+values. If you do not specify custom tick locations, matplotlib will do 
+its best to place them for you.
 
 - *Line Controls*  
-the line controls area contains settings for the lines of your chart. Up to four lines can be added to a single chart. Each line control area contains the same settings.
+the line controls area contains settings for the lines of your chart. Up 
+to four lines can be added to a single chart. Each line control area 
+contains the same settings.
 
     - *Data Source*  
-the data source control specifies the data to be charted. All valid CSV data elements contained within the data folder will be available in this list.
+the data source control specifies the data to be charted. All valid CSV 
+data elements contained within the data folder will be available in this 
+list.
 
     - *Annotate*  
-annotations will place the value of the data point as a label on the chart (for each observation). Caution - use this setting sparingly as too many annotations make for ugly charts.
+annotations will place the value of the data point as a label on the 
+chart (for each observation). Caution - use this setting sparingly as 
+too many annotations make for ugly charts.
 
     - *Fill*  
-if enabled, the fill control will cause the area under the line to be filled with the same color as the line color (but with some transparency.
+if enabled, the fill control will cause the area under the line to be 
+filled with the same color as the line color (but with some transparency.
 
     - *Color*  
-the line color dropdown list specifies the color that you would like for each line.
+the line color dropdown list specifies the color that you would like for 
+each line.
 
     - *Custom*  
-if you choose a line color setting of "Custom", you will enable an additional control to allow custom colors to be specified. Custom colors must be specified using standard HEX color specifier. A good starting point for ideas is Wikipedia. Be sure to look at the HEX specifier associated with your desired color (it will look something like: #123456). Custom colors will not be available within the plugin until they have been enabled in the Advanced Settings dialog.
+if you choose a line color setting of "Custom", you will enable an 
+additional control to allow custom colors to be specified. Custom colors 
+must be specified using standard HEX color specifier. A good starting 
+point for ideas is Wikipedia. Be sure to look at the HEX specifier 
+associated with your desired color (it will look something like: #123456). 
+Custom colors will not be available within the plugin until they have 
+been enabled in the Advanced Settings dialog.
 
     - *Legend Label*  
-any text included here will be used as the legend label for this line. The field must be empty for the default label to be used. Entering a space here will cause no label to be displayed (technically, a space will be displayed).
+any text included here will be used as the legend label for this line. The 
+field must be empty for the default label to be used. Entering a space 
+here will cause no label to be displayed (technically, a space will be 
+displayed).
 
     - *Style*  
-the line style dropdown list specifies the type of line that you would like for each line.
+the line style dropdown list specifies the type of line that you would 
+like for each line.
 
     - *Marker Color*  
-if a marker is specified, this setting will control the color of the marker. Custom marker colors are supported.
+if a marker is specified, this setting will control the color of the 
+marker. Custom marker colors are supported.
 
     - *Marker Style*  
-if a marker is desired for each observation, select the style from the dropdown list.
+if a marker is desired for each observation, select the style from the 
+dropdown list.
 
     - *Plot Min*  
-If enabled, the plot min control will put a horizontal line on the chart at the minimum value. Note that this will be the minimum value of the data reflected in the chart, and not necessarily the minimum value of the data contained within the CSV file.
+If enabled, the plot min control will put a horizontal line on the chart 
+at the minimum value. Note that this will be the minimum value of the 
+data reflected in the chart, and not necessarily the minimum value of the 
+data contained within the CSV file.
 
     - *Plot Max*  
-If enabled, the plot max control will put a horizontal line on the chart at the maximum value. Note that this will be the maximum value of the data reflected in the chart, and not necessarily the maximum value of the data contained within the CSV file.
+If enabled, the plot max control will put a horizontal line on the chart 
+at the maximum value. Note that this will be the maximum value of the 
+data reflected in the chart, and not necessarily the maximum value of 
+the data contained within the CSV file.
 
 - *Custom Line Segments*  
-Custom line segments allow you to add extra lines to a chart. Custom line segments will not be available within the plugin until they have been enabled in the Advanced Settings dialog.
+Custom line segments allow you to add extra lines to a chart. Custom 
+line segments will not be available within the plugin until they have 
+been enabled in the Advanced Settings dialog.
 
     - *Constants*  
-        These line segments (if enabled) require value pairs: a value to chart (integer or float) and a color. The values must entered as tuples and separated by commas when there is more than one. For example, an entry like this: (123.4, 'blue'), (234.5, 'green') will cause two horizontal lines to be added to your chart. Single segment entries must still be entered as a tuple (see image).
+        These line segments (if enabled) require value pairs: a value to 
+        chart (integer or float) and a color. The values must entered as 
+        tuples and separated by commas when there is more than one. For 
+        example, an entry like this: (123.4, 'blue'), (234.5, 'green') 
+        will cause two horizontal lines to be added to your chart. Single 
+        segment entries must still be entered as a tuple (see image).
     
         Example:  
-        On a weather forecast chart, you might want a line to denote a freeze threshold. Such a threshold could be done thusly: (32.0, 'blue') or (0.0, 'blue') (see 10 Day Forecast Image below).
+        On a weather forecast chart, you might want a line to denote a 
+        freeze threshold. Such a threshold could be done thusly: `(32.0, 
+        'blue')` or `(0.0, 'blue')` (see 10 Day Forecast sample image).
 
     - *Line Style*  
-Click on the line style dropdown list to specify the type of line that you would like for your custom line segment.
+Click on the line style dropdown list to specify the type of line that 
+you would like for your custom line segment.
 
 ### Bar Charts
-Bar chart devices are like line charts, except the data points are charted with typical bars. These chart types are typically better for plots with fewer observations.
+Bar chart devices are like line charts, except the data points are 
+charted with typical bars. These chart types are typically better for 
+plots with fewer observations.
 
 ### Calendar Graphics
-Calendar devices are used to create images that represent a typical calendar month for display on control pages.
+Calendar devices are used to create images that represent a typical 
+calendar month for display on control pages.
 
 ### Line Charts
 placeholder
 
 ### Matplotlib Parameters
-The Matplotlib Parameters Device a special device type which is not used for generating charts. It is used as a repository that holds the initial matplotlibrc configuration settings so that you can see at a glance the initial parameters that the plugin uses before any customizations are applied. There are no settings or configurations for the Matplotlib Parameters device.
+The Matplotlib Parameters Device a special device type which is not used 
+for generating charts. It is used as a repository that holds the initial 
+matplotlibrc configuration settings so that you can see at a glance the 
+initial parameters that the plugin uses before any customizations are 
+applied. There are no settings or configurations for the Matplotlib 
+Parameters device.
 
 ### Multiline Text
 placeholder
 
 ### Polar Charts
-Polar charts are used to plot directional data like wind. The charts are capable of plotting both speed and direction on the same chart.
+Polar charts are used to plot directional data like wind. The charts are 
+capable of plotting both speed and direction on the same chart.
 
 ### Scatter Charts
 placeholder
 
 ### Weather Forecast Charts
 - *10 Day Forecast Chart*  
-These charts are designed to work directly (and only) with WUnderground Plugin 10 Day Forecast devices (see below).
+These charts are designed to work directly (and only) with WUnderground 
+Plugin 10 Day Forecast devices (see below).
 
 - *24 Hour Forecast Chart*  
-These charts are designed to work directly (and only) with WUnderground Plugin 24 Hour Forecast devices.
+These charts are designed to work directly (and only) with WUnderground 
+Plugin 24 Hour Forecast devices.
 
-Some fields require a valid value or the value 'None'. For example, a custom width value must either be a valid value in pixels or None. A blank will cause an error. If there's a problem, the plugin will try to fix the error for you. Other things can be blank -- like a title -- because entering 'None' will generate a title 'None'.
+Some fields require a valid value or the value 'None'. For example, a 
+custom width value must either be a valid value in pixels or None. A 
+blank will cause an error. If there's a problem, the plugin will try to 
+fix the error for you. Other things can be blank -- like a title -- 
+because entering 'None' will generate a title 'None'.
 
 ***Important!***  
-Note that any changes made to the settings for a particular charting device will not be reflected in your charts until the plugin refreshes them at the next refresh point. If you would like to see your changes reflected immediately, please select "Redraw Charts Now" from the plugin menu.
+Note that any changes made to the settings for a particular charting 
+device will not be reflected in your charts until the plugin refreshes 
+them at the next refresh point. If you would like to see your changes 
+reflected immediately, please select "Redraw Charts Now" from the plugin 
+menu.
