@@ -1,6 +1,6 @@
 [home](https://github.com/DaveL17/matplotlib/wiki)  
 [download](https://github.com/DaveL17/matplotlib/releases)  
-[requirements](https://github.com/DaveL17/matplotlib/wiki/requirements)  
+[requirements](https://github.com/DaveL17/matplotlib/wiki/requirements)
 ---
 [actions](https://github.com/DaveL17/matplotlib/wiki/actions)  
 [configuration](https://github.com/DaveL17/matplotlib/wiki/configuration)  
@@ -15,4 +15,4 @@
 [scripting](https://github.com/DaveL17/matplotlib/wiki/scripting)  
 [style sheets](https://github.com/DaveL17/matplotlib/wiki/style_sheets)  
 [triggers](https://github.com/DaveL17/matplotlib/wiki/triggers)  
-
+[tutorials](https://github.com/DaveL17/matplotlib/wiki/tutorials)  
