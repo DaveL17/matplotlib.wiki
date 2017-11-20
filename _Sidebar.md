@@ -1,4 +1,5 @@
 [home](https://github.com/DaveL17/matplotlib/wiki)  
+---
 [download](https://github.com/DaveL17/matplotlib/releases)  
 [requirements](https://github.com/DaveL17/matplotlib/wiki/requirements)
 ---
