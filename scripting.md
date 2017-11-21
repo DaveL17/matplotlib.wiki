@@ -4,7 +4,7 @@ The bundle identifier for the Matplotlib plugin is:
 `com.fogbert.indigoplugin.matplotlib`
 
 *Experimental Matplotlib Plugin API*  
-The plugin now sports experimental API that will be expanded over time (and 
+The plugin now sports an experimental API that will be expanded over time (and 
 become less experimental over time, too). This can be used by scripters to 
 send data to generate charts. The following is a rudimentary example. All 
 payload elements are required; however, you are not required to specify 

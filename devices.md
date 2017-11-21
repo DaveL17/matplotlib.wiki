@@ -1,13 +1,13 @@
 Presently, the plugin contains functionality for several charting devices including:
 
-- [Bar Charts](#bar-charts)
-- [Calendar graphics](#calendar-graphics)
-- [Line Charts](#line-charts)
+- [Bar Chart](#bar-charts)
+- [Calendar](#calendar-graphics)
+- [Line Chart](#line-charts)
 - [Matplotlib Parameters](#matplotlib-parameters)
-- [Multiline Text Graphics](#multiline-text)
-- [Polar Charts](#polar-charts)
-- [Scatter Charts](#scatter-charts)
-- [Weather Forecast Charts](#weather-forecast-charts)
+- [Multiline Text](#multiline-text)
+- [Polar Chart](#polar-charts)
+- [Scatter Chart](#scatter-charts)
+- [Weather Forecast Chart](#weather-forecast-charts)
 
 Your First Plot  
 Once you have some data to chart, it's time to create your first plot. 

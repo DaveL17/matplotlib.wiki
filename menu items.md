@@ -31,7 +31,7 @@ Select this option to disable all Matplotlib plugin devices.
 - *Enable All Devices*  
 Select this option to enable all Matplotlib plugin devices.
 ---
-- *Advanced Settings*  
+- *[Advanced Settings](https://github.com/DaveL17/matplotlib/wiki/advanced_settings)*  
 Select this option to set several items which affect the functionality of 
 the plugin. These options are generally straightforward.
 
