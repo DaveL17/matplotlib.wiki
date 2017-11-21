@@ -217,20 +217,22 @@ been enabled in the Advanced Settings dialog.
         'blue')` or `(0.0, 'blue')` (see 10 Day Forecast sample image).
 
     - *Line Style*  
-Click on the line style dropdown list to specify the type of line that 
-you would like for your custom line segment.
+        Click on the line style dropdown list to specify the type of line 
+        that you would like for your custom line segment.
 
 ### Bar Charts
 Bar chart devices are like line charts, except the data points are 
 charted with typical bars. These chart types are typically better for 
-plots with fewer observations.
+plots with fewer observations. They are also good for plotting boolean
+values like on/off or open/closed. 
 
 ### Calendar Graphics
 Calendar devices are used to create images that represent a typical 
 calendar month for display on control pages.
 
 ### Line Charts
-placeholder
+Line charts are one of the most basic of the chart types. They present data
+points with lines connecting each point. [Sample](img/img_chart_line.png)
 
 ### Matplotlib Parameters
 The Matplotlib Parameters Device a special device type which is not used 
@@ -241,19 +243,26 @@ applied. There are no settings or configurations for the Matplotlib
 Parameters device.
 
 ### Multiline Text
-placeholder
+You can use the multiline text device to do precisely that--create a 
+Matplotlib graphic that contains text spread across multiple lines.
+[Sample](img/img_chart_multiline.png)
 
 ### Polar Charts
 Polar charts are used to plot directional data like wind. The charts are 
 capable of plotting both speed and direction on the same chart.
+[Sample](img/img_chart_wind_rose.png)
 
 ### Scatter Charts
-placeholder
+Scatter charts are a lot like line charts, only there's no line connecting
+the various observations. This is a good chart type when there's not a
+direct relationship between two data points (or you don't care about the
+relationship between two data points). For example, scatter charts
+are good for plotting wind direction [Sample](img/img_chart_wind_direction.png).
 
 ### Weather Forecast Charts
 - *10 Day Forecast Chart*  
 These charts are designed to work directly (and only) with WUnderground 
-Plugin 10 Day Forecast devices (see below).
+Plugin 10 Day Forecast devices (see below). [Sample](img/img_chart_10_day_forecast.png)
 
 - *24 Hour Forecast Chart*  
 These charts are designed to work directly (and only) with WUnderground 
