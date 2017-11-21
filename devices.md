@@ -23,7 +23,7 @@ are the settings for the line chart type.
 
 - *Output Filename*  
 Here, we just enter the full name of the chart--something like: 
-chart_illumination.png. You shouldn't include a path, that is set in the 
+*chart_illumination.png*. You shouldn't include a path, that is set in the 
 main plugin configuration dialog.
 
 - *Chart Controls*
@@ -207,14 +207,16 @@ been enabled in the Advanced Settings dialog.
         These line segments (if enabled) require value pairs: a value to 
         chart (integer or float) and a color. The values must entered as 
         tuples and separated by commas when there is more than one. For 
-        example, an entry like this: (123.4, 'blue'), (234.5, 'green') 
+        example, an entry like this: `(123.4, 'blue')`, `(234.5, 'green')` 
         will cause two horizontal lines to be added to your chart. Single 
         segment entries must still be entered as a tuple (see image).
     
         Example:  
         On a weather forecast chart, you might want a line to denote a 
         freeze threshold. Such a threshold could be done thusly: `(32.0, 
-        'blue')` or `(0.0, 'blue')` (see 10 Day Forecast sample image).
+        'blue')` or `(0.0, 'blue')` 
+        (see [10-day Forecast ](img/img_chart_10_day_forecast.png) 
+        sample image).
 
     - *Line Style*  
         Click on the line style dropdown list to specify the type of line 
