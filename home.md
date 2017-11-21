@@ -19,7 +19,7 @@ Text Charts, and WUnderground Plugin Charts.
 The Matplotlib plugin is designed to make creating visually appealing 
 charts for Indigo control pages easy. Many of the chart attributes, such 
 as background color, font styles and chart size can be managed centrally
---for example, you can change the background color of all your charts 
+-- for example, you can change the background color of all your charts 
 simultaneously. You can add additional customizations to each individual 
 chart if you like, such as overriding the default chart size or displaying 
 a chart legend only on selected charts. The overriding emphasis in 
