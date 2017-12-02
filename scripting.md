@@ -16,9 +16,6 @@ dictionary (as does the entire payload). The path argument is the full
 path where you would like the image to be saved.
 
 ```python
-#! /usr/bin/env python
-# -*- coding: utf-8 -*-
-
 matplotlibPlugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 payload = {'x_values': [1, 2, 3],
            'y_values': [2, 4, 7],
