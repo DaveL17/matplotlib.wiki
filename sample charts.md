@@ -1,7 +1,7 @@
 ## Common Charts
 Note that GitHub may resize the images below as needed 
 for your browser and resolution. In order to see the image 
-in full size, click the "View Full Size" link.
+in its original size, click the "View Full Size" link.
 
 #### Calendar
 ![Calendar Chart](img/img_chart_calendar.png)  
