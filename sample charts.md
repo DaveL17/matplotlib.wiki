@@ -5,6 +5,7 @@
 
 #### Line
 ![Line Chart](img/img_chart_line.png)
+[Line Chart](img/img_chart_line.png)
 
 #### Multiline
 ![Multiline Text](img/img_chart_multiline.png)
