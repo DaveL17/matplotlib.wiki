@@ -23,11 +23,11 @@ to be charted.
 
 | Label | Location |
 |:---:|:---:|
-| N | 0 |
-| E | 90 |
-| S | 180 |
-| W | 270 |
 | N | 360 |
+| W | 270 |
+| S | 180 |
+| E | 90 |
+| N | 0 |
 
   You can also use this feature to force your charts to display 
 Y axis values in a preferred way. For example, for a relative 
