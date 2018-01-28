@@ -242,7 +242,9 @@ for generating charts. It is used as a repository that holds the initial
 matplotlibrc configuration settings so that you can see at a glance the 
 initial parameters that the plugin uses before any customizations are 
 applied. There are no settings or configurations for the Matplotlib 
-Parameters device.
+Parameters device. You do not need to establish this device
+for the plugin to work. It is simply a way to inspect Matplotlib's
+initial settings.
 
 ### Multiline Text
 You can use the multiline text device to do precisely that--create a 
