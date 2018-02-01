@@ -146,6 +146,16 @@ the data source control specifies the data to be charted. All valid CSV
 data elements contained within the data folder will be available in this 
 list.
 
+    - *Adjustment Factor*  
+the adjustment factor allows you to perform transformations on your 
+data as they are plotted.  For example, you might want to plot four 
+binary sources on one chart. Adding an adjustment factor would 
+allow you to shift line up or down by that factor. For example, one 
+binary plot would be plotted on Y=0 and y=1 and the second could 
+be plotted on Y=2 and Y=3 (by increasing all the observations by 
+2.) See the [tutorials page](tutorials.md) for a step-by-step example and the 
+[sample charts page](sample%20charts.md).
+
     - *Annotate*  
 annotations will place the value of the data point as a label on the 
 chart (for each observation). Caution - use this setting sparingly as 
