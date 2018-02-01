@@ -141,12 +141,12 @@ the line controls area contains settings for the lines of your chart. Up
 to four lines can be added to a single chart. Each line control area 
 contains the same settings.
 
-    - *Data Source*  
+- *Data Source*  
 the data source control specifies the data to be charted. All valid CSV 
 data elements contained within the data folder will be available in this 
 list.
 
-    - *Adjustment Factor*  
+- *Adjustment Factor*  
 the adjustment factor allows you to perform transformations on your 
 data as they are plotted.  For example, you might want to plot four 
 binary sources on one chart. Adding an adjustment factor would 
@@ -155,6 +155,11 @@ binary plot would be plotted on Y=0 and y=1 and the second could
 be plotted on Y=2 and Y=3 (by increasing all the observations by 
 2.) See the [tutorials page](tutorials.md) for a step-by-step example and the 
 [sample charts page](sample%20charts.md).
+
+The following are examples of valid adjustment factors:
++ 1
+* 2
+* 2 + 1
 
     - *Annotate*  
 annotations will place the value of the data point as a label on the 
