@@ -17,7 +17,7 @@ transformation to the data to be charted:
 | Line 2 | + 3 (plots on 3 and 4) |
 | Line 3 | + 5 (plots on 5 and 6) |
 | Line 4 | + 7 (plots on 7 and 8) |
-| Tick Labels | [off,on,off,on,off,on,off,on |
+| Tick Labels | off,on,off,on,off,on,off,on |
 | Tick Locations | 1,2,3,4,5,6,7,8 |
 |Y Axis Range | 0-9 |  
 
