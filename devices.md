@@ -268,7 +268,14 @@ Matplotlib graphic that contains text spread across multiple lines.
 
 ### Polar Charts
 Polar charts are used to plot directional data like wind. The charts are 
-capable of plotting both speed and direction on the same chart.
+capable of plotting both speed and direction on the same chart. An important 
+thing to keep in mind is that the plugin is agnostic about the data you use 
+with respect to its currency. That is, if you tell the plugin to use 10 
+values, it's going to use the 10 most recent values even if they don't 
+necessarily match up. For example, if your last observation for wind speed 
+is from an hour ago and your last observation for wind direction is from last 
+week, they plugin is not going to know. You're in charge of keeping your
+observations proximate.
 [Sample](img/img_chart_wind_rose.png)
 
 ### Scatter Charts
