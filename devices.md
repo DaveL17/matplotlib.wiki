@@ -243,6 +243,16 @@ charted with typical bars. These chart types are typically better for
 plots with fewer observations. They are also good for plotting boolean
 values like on/off or open/closed. 
 
+### Battery Health
+Battery Health devices are linked directly to Indigo in that they will report
+the health of all battery-powered devices currently known. When you add a
+new battery-powered device to Indigo, the chart will be updated to include 
+the new device automatically (you must have a configured Battery Health 
+Device created in the plugin.) The color of the bars that represent each 
+device can be controlled to display whether a device has reached a "caution" 
+level or a "warning" level based on the percentage of life remaining (there 
+is a default setting of 10 and 5 percent respectively.) [Sample](img/img_chart_battery.png)
+
 ### Calendar Graphics
 Calendar devices are used to create images that represent a typical 
 calendar month for display on control pages.
@@ -292,7 +302,9 @@ Plugin 10 Day Forecast devices (see below). [Sample](img/img_chart_10_day_foreca
 
 - *24 Hour Forecast Chart*  
 These charts are designed to work directly (and only) with WUnderground 
-Plugin 24 Hour Forecast devices.
+Plugin 24 Hour Forecast devices. There is an additional feature for the 
+24 Hour Forecast device to (optionally) display daylight hours. If enabled, 
+the plot will include shaded areas for daylight hours. [Sample](img/img_chart_24_hour_forecast.png)
 
 Some fields require a valid value or the value 'None'. For example, a 
 custom width value must either be a valid value in pixels or None. A 
