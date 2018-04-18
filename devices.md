@@ -1,6 +1,7 @@
 Presently, the plugin contains functionality for several charting devices including:
 
 - [Bar Chart](#bar-charts)
+- [Battery Health Chart](#battery-health)
 - [Calendar](#calendar-graphics)
 - [Line Chart](#line-charts)
 - [Matplotlib Parameters](#matplotlib-parameters)
