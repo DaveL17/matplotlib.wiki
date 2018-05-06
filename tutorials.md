@@ -1,3 +1,7 @@
+[Using Adjustment Factors](#*using-adjustment-factors*)  
+[Using Custom Axis Labels](#*using-custom-axis-labels*)  
+[Creating Custom CSV Data](#*creating-custom-csv-data*)  
+
 ### *Using Adjustment Factors*  
   You can elect to use a chart adjustment factor to allow multiple
 sources to be displayed on the same chart with finer-grained control 
