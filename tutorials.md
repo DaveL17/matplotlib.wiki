@@ -123,10 +123,10 @@ created two Indigo Triggers: one for 'running' and one for 'not running'.
     * Execute Script (Script and File Actions)
     * Embedded Python
 
-![Trigger](img/img_tutorial_customCSV_trigger.png)
+![Trigger](img/img_tutorial_customCSV_trigger.png)  
 [View Full Size](img/img_tutorial_customCSV_trigger.png)
 
-![Action](img/img_tutorial_customCSV_action.png)
+![Action](img/img_tutorial_customCSV_action.png)  
 [View Full Size](img/img_tutorial_customCSV_action.png)
 
 Paste the following code into the scripting window:
