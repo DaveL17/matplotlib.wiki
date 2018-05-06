@@ -21,7 +21,7 @@ transformation to the data to be charted:
 | Tick Locations | 1,2,3,4,5,6,7,8 |
 |Y Axis Range | 0-9 |  
 
-![Line Chart with Adjustment](img/img_chart_binary_line.png)
+![Line Chart with Adjustment](img/img_chart_binary_line.png)  
 [View Full Size](img/img_chart_binary_line.png)
 
   These transformations are applied in real time and do not change 
