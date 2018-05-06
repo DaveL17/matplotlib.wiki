@@ -1,8 +1,8 @@
-[Using Adjustment Factors](#*using-adjustment-factors*)  
-[Using Custom Axis Labels](#*using-custom-axis-labels*)  
-[Creating Custom CSV Data](#*creating-custom-csv-data*)  
+[Using Adjustment Factors](#using-adjustment-factors)  
+[Using Custom Axis Labels](#using-custom-axis-labels)  
+[Creating Custom CSV Data](#creating-custom-csv-data)  
 
-### *Using Adjustment Factors*  
+### Using Adjustment Factors  
   You can elect to use a chart adjustment factor to allow multiple
 sources to be displayed on the same chart with finer-grained control 
 over how the data are displayed. For example, the following chart 
@@ -31,7 +31,7 @@ transformation to the data to be charted:
   These transformations are applied in real time and do not change 
 the underlying data
 
-### *Using Custom Axis Labels*  
+### Using Custom Axis Labels    
   You can elect to use custom labels on the Y axis of select chart 
 types. This gives you greater control over how your axis will appear. 
 For example, consider the following wind direction chart:
@@ -93,7 +93,7 @@ or add units:
 | 75% | 75 |
 | 100% | 100 |
 
-### *Creating Custom CSV Data*  
+### Creating Custom CSV Data  
   The CSV Engine device works well for taking snapshots of data at routine
 intervals (I have mine set to log every 15 minutes).  However, sometimes
 you may wish to have more granular logging to track the exact times that
@@ -106,7 +106,7 @@ plugin--the benefit of the following method is that *you have a greater
 level of control over the conditions governing when the logging takes 
 place.* 
 
-#### *Example - Logging a Dehumidifier*
+#### Example - Logging a Dehumidifier  
   I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
 The Smart Switch reads power usage, so I can use that to determine whether 
 the dehumidifier is running or idle based on the power being consumed. When 
