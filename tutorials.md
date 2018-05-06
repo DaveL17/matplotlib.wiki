@@ -88,3 +88,83 @@ or add units:
 | 50% | 50 |
 | 75% | 75 |
 | 100% | 100 |
+
+### *Creating Custom CSV Data*  
+  The CSV Engine device works well for taking snapshots of data at routine
+intervals (I have mine set to log every 15 minutes).  However, sometimes
+you may wish to have more granular logging to track the exact times that
+certain events take place or to log every change to a device. This is a
+fairly easy thing to do when you combine the power of Indigo Triggers and
+a little bit of simple Python programming. You do not need to know how to
+program Python to use this method. Note that there are other ways to track
+all changes to a device--including using Indigo's built-in SQL Logger plugin--
+the benefit of the following method is that *you have a greater level of control 
+over the conditions governing when the logging takes place.* 
+
+#### *Example - Logging a Dehumidifier*
+  I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
+The Smart Switch reads power usage, so I can use that to determine whether 
+the dehumidifier is running or idle based on the power being consumed. When 
+running, the dehumidifier uses approximately 80 Watts, so I decided to 
+consider any draw greater than 75 Watts to be 'on' and any draw less than 
+75 Watts to be 'off'. To log the change in the dehumidifier's state, I 
+created two Indigo Triggers: one for 'running' and one for 'not running'.
+
+* Trigger: 
+    * **Name:** "Dehumidifier - Off State"
+    * **Type:** Device State Changed
+    * **Device:** Basement - Dehumidifier
+    * Current Load (Watts)
+    * Becomes Less Than 75.
+* Condition
+    * (I used no conditions)
+* Actions:
+    * Execute Script (Script and File Actions)
+    * Embedded Python
+
+![Trigger](img/img_tutorial_customCSV_trigger.png)
+[View Full Size](img/img_tutorial_customCSV_trigger.png)
+![Action](img/img_tutorial_customCSV_action.png)
+[View Full Size](img/img_tutorial_customCSV_action.png)
+
+Paste the following code into the scripting window:
+
+```python
+import os
+import datetime
+
+data_file = "/Users/dave/Dropbox/Indigo Logs/dehumidifier.csv"
+heading = "dehumidifier"
+
+if not os.path.isfile(data_file):
+    with open(data_file, 'a') as outfile:
+        outfile.write(u"timestamp, heading\n")
+
+with open(data_file, 'a') as outfile:
+    outfile.write(u"{0}, {1}\n".format(datetime.datetime.now(), 'false'))
+```
+
+  A few notes about the Python script. The first group of lines set the 
+environment variables for the script--where to write the data, and a 
+column heading for the data file. The second group of lines will check to 
+determine if a valid file exists for the data to be stored and will create 
+the file if it doesn't exist. The third group of lines will write the actual 
+data to be logged.
+
+  You will need to change a couple lines to fit your installation:
+1. data_file (change this to point to your folder and filename). To use the 
+resulting data in the matplotlib plugin, you should save the file to the 
+same folder where your other CSV data reside.
+1. heading (change this to something appropriate for your needs.)
+
+  When the power draw becomes less than 75 Watts, the script writes a 
+timestamp and 'false' to indicate the dehumidifier is not running.
+
+  Once you've saved the Trigger, duplicate it and change the
+trigger's name to 'Dehumidifier - On State', change 'Becomes Less Than' to
+'Becomes Greater Than', and change the Python script to write 'true' instead 
+of 'false'. Be sure to save your changes.
+
+  *Important Note:* this script will continue to write to this file without 
+any consideration to the total number of observations within the file. So, over 
+time, the number of observations could become quite large.
