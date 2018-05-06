@@ -97,9 +97,10 @@ certain events take place or to log every change to a device. This is a
 fairly easy thing to do when you combine the power of Indigo Triggers and
 a little bit of simple Python programming. You do not need to know how to
 program Python to use this method. Note that there are other ways to track
-all changes to a device--including using Indigo's built-in SQL Logger plugin--
-the benefit of the following method is that *you have a greater level of control 
-over the conditions governing when the logging takes place.* 
+all changes to a device--including using Indigo's built-in SQL Logger 
+plugin--the benefit of the following method is that *you have a greater 
+level of control over the conditions governing when the logging takes 
+place.* 
 
 #### *Example - Logging a Dehumidifier*
   I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
@@ -124,6 +125,7 @@ created two Indigo Triggers: one for 'running' and one for 'not running'.
 
 ![Trigger](img/img_tutorial_customCSV_trigger.png)
 [View Full Size](img/img_tutorial_customCSV_trigger.png)
+
 ![Action](img/img_tutorial_customCSV_action.png)
 [View Full Size](img/img_tutorial_customCSV_action.png)
 
