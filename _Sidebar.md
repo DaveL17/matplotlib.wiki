@@ -11,6 +11,7 @@
 [faqs](https://github.com/DaveL17/matplotlib/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/matplotlib/wiki/installation)  
 [menu items](https://github.com/DaveL17/matplotlib/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/matplotlib/wiki/privacy)  
 [requirements](https://github.com/DaveL17/matplotlib/wiki/requirements)  
 [sample charts](https://github.com/DaveL17/matplotlib/wiki/sample_charts)  
 [scripting](https://github.com/DaveL17/matplotlib/wiki/scripting)  
