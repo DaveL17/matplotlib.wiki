@@ -144,10 +144,10 @@ heading = "dehumidifier"
 
 if not os.path.isfile(data_file):
     with open(data_file, 'a') as outfile:
-        outfile.write(u"timestamp, heading\n")
+        outfile.write(u"{0},{1}\n".format("timestamp", heading))
 
 with open(data_file, 'a') as outfile:
-    outfile.write(u"{0}, {1}\n".format(datetime.datetime.now(), 'false'))
+    outfile.write(u"{0},{1}\n".format(datetime.datetime.now(), 'False'))
 ```
 
   A few notes about the Python script. The first group of lines set the 
