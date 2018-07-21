@@ -139,7 +139,7 @@ its best to place them for you.
 
 - *Line Controls*  
 the line controls area contains settings for the lines of your chart. Up 
-to four lines can be added to a single chart. Each line control area 
+to six lines can be added to a single chart. Each line control area 
 contains the same settings.
 
 - *Data Source*  
@@ -152,63 +152,55 @@ the adjustment factor allows you to perform transformations on your
 data as they are plotted.  For example, you might want to plot four 
 binary sources on one chart. Adding an adjustment factor would 
 allow you to shift line up or down by that factor. For example, one 
-binary plot would be plotted on Y=0 and y=1 and the second could 
-be plotted on Y=2 and Y=3 (by increasing all the observations by 
+binary plot would be plotted on `Y=0` and `y=1` and the second could 
+be plotted on `Y=2` and `Y=3` (by increasing all the observations by 
 2.) See the [tutorials page](tutorials.md) for a step-by-step example and the 
 [sample charts page](sample%20charts.md).
 
-The following are examples of valid adjustment factors:
-+ 1
-* 2
-* 2 + 1
+  The following are examples of valid adjustment factors:
 
-    - *Annotate*  
+      + 1  
+      * 2  
+      * 2 + 1
+
+  - *Annotate*  
 annotations will place the value of the data point as a label on the 
 chart (for each observation). Caution - use this setting sparingly as 
 too many annotations make for ugly charts.
 
-    - *Fill*  
+  - *Fill*  
 if enabled, the fill control will cause the area under the line to be 
 filled with the same color as the line color (but with some transparency.
 
-    - *Color*  
+  - *Color*  
 the line color dropdown list specifies the color that you would like for 
 each line.
 
-    - *Custom*  
-if you choose a line color setting of "Custom", you will enable an 
-additional control to allow custom colors to be specified. Custom colors 
-must be specified using standard HEX color specifier. A good starting 
-point for ideas is Wikipedia. Be sure to look at the HEX specifier 
-associated with your desired color (it will look something like: #123456). 
-Custom colors will not be available within the plugin until they have 
-been enabled in the Advanced Settings dialog.
-
-    - *Legend Label*  
+  - *Legend Label*  
 any text included here will be used as the legend label for this line. The 
 field must be empty for the default label to be used. Entering a space 
 here will cause no label to be displayed (technically, a space will be 
 displayed).
 
-    - *Style*  
+  - *Style*  
 the line style dropdown list specifies the type of line that you would 
 like for each line.
 
-    - *Marker Color*  
+  - *Marker Color*  
 if a marker is specified, this setting will control the color of the 
 marker. Custom marker colors are supported.
 
-    - *Marker Style*  
+  - *Marker Style*  
 if a marker is desired for each observation, select the style from the 
 dropdown list.
 
-    - *Plot Min*  
+  - *Plot Min*  
 If enabled, the plot min control will put a horizontal line on the chart 
 at the minimum value. Note that this will be the minimum value of the 
 data reflected in the chart, and not necessarily the minimum value of the 
 data contained within the CSV file.
 
-    - *Plot Max*  
+  - *Plot Max*  
 If enabled, the plot max control will put a horizontal line on the chart 
 at the maximum value. Note that this will be the maximum value of the 
 data reflected in the chart, and not necessarily the maximum value of 
@@ -219,7 +211,7 @@ Custom line segments allow you to add extra lines to a chart. Custom
 line segments will not be available within the plugin until they have 
 been enabled in the Advanced Settings dialog.
 
-    - *Constants*  
+  - *Constants*  
         These line segments (if enabled) require value pairs: a value to 
         chart (integer or float) and a color. The values must entered as 
         tuples and separated by commas when there is more than one. For 
@@ -234,7 +226,7 @@ been enabled in the Advanced Settings dialog.
         (see [10-day Forecast ](img/img_chart_10_day_forecast.png) 
         sample image).
 
-    - *Line Style*  
+  - *Line Style*  
         Click on the line style dropdown list to specify the type of line 
         that you would like for your custom line segment.
 
