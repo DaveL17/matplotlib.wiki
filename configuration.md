@@ -13,10 +13,6 @@ the server at all times.
 If the default folder is used, the images will be automatically available 
 in the Indigo control page editor.
 
-- *Refresh Interval*  
-  How often the plugin will generate new CSV data (if applicable) and a new 
-version of your charts.
-
 - *Resolution*  
   The resolution of the image files (in DPI). The default is 100 and will 
 probably work just fine for most users.

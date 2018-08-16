@@ -27,6 +27,9 @@ Here, we just enter the full name of the chart--something like:
 *chart_illumination.png*. You shouldn't include a path, that is set in the 
 main plugin configuration dialog.
 
+- *Refresh Interval*  
+How frequently the plugin will generate a new chart.
+
 - *Chart Controls*
     - *Use Size 2?*  
 Sometimes, you might want the size of your chart to be different than the 
