@@ -41,11 +41,6 @@ will not cause a new set of CSV data to be saved to any CSV Engine data
 elements. This is especially useful while testing new chart formatting 
 options.
 
-- *Check for Plugin Updates*  
-Selecting this option will check to determine whether you are running the 
-most recent version of the plugin. This requires an active Internet 
-connection.
-
 - *About Matplotlib*  
 Provides some information about Matplotlib (not the plugin, but the 
 underlying code that does the actual charting work).
