@@ -8,10 +8,20 @@ your CSV data or if you choose, the plugin can create CSV data files for
 you (more on the data in a bit). The specified folder must be visible to 
 the server at all times.
 
+  **IMPORTANT:**  It is recommended that you choose a location other than
+the default location (which is tied to the version of Indigo at the time 
+the plugin was installed.) If you retain this default setting, it may 
+become out of sync when Indigo is later updated.
+
 - *Save Images To*  
   This is the folder where the plugin will save the image files it creates. 
 If the default folder is used, the images will be automatically available 
 in the Indigo control page editor.
+
+  **IMPORTANT:**  It is recommended that you choose a location other than
+the default location (which is tied to the version of Indigo at the time 
+the plugin was installed.) If you retain this default setting, it may 
+become out of sync when Indigo is later updated.
 
 - *Resolution*  
   The resolution of the image files (in DPI). The default is 100 and will 

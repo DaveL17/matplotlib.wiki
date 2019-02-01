@@ -4,6 +4,13 @@ the plugin doesn't require access to the Internet in order to function;
 however, some features--like the software version update check--do require 
 Internet access.
 
+#### I downloaded the latest build of the plugin from GitHub and it broke my system. What gives?
+
+it is highly recommended that you always obtain the latest version of the plugin 
+from the Indigo Plugin Store. GitHub builds that have not been officially released 
+will likely contain bugs and they can sometimes be dramatic. There is every possibility 
+that the latest version on GitHub has not yet been tested and may break your system.
+
 #### My charts don't seem to be updating. What gives?
 
 this condition is most likely caused by refreshing a chart more frequently than 
