@@ -32,9 +32,15 @@ transformation to the data to be charted:
 the underlying data
 
 ### Using Custom Axis Labels    
-  You can elect to use custom labels on the Y axis of select chart 
-types. This gives you greater control over how your axis will appear. 
-For example, consider the following wind direction chart:
+  Matplotlib helpfully tries to set axis ticks and labels for us. 
+However, sometimes, its best guess isn't good enough and you might find 
+your axis labelled with values like (0, 0, 1, 1, 2, 2). You can often 
+adjust the precision setting of the scale to a finer level and fix that 
+condition. However, you can also elect to use custom labels on the Y 
+axis of select chart types. This gives you greater control over how 
+your axis will appear. 
+
+  For example, consider the following wind direction chart:
 
 ![Wind Direction Chart](img/img_chart_wind_direction.png)  
 [View Full Size](img/img_chart_wind_direction.png)
