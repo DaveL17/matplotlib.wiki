@@ -2,12 +2,6 @@
 
 Advanced Settings
 
-- *Enable Custom Colors*  
-Adds controls to plot with user-defined colors. If later disabled, 
-previously defined colors will still be used until a new color is 
-selected. The plugin is limited to standard color options until this 
-setting is enabled.
-
 - *Enable Custom Line Segments*  
 If enabled, this setting will allow you to plot custom lines on charts at 
 user-specified values and with user-defined colors. This feature is useful 
