@@ -47,7 +47,7 @@ blank, the plugin will attempt to fix the setting for you. Also note that
 it is not necessary to set both values. You can choose to set only height 
 or width and leave the other as None.
 
-    - *Custom Font Size?*  
+    - *Custom Font Sizes?*  
 It is sometimes necessary to make adjustments to your charts when they 
 are going to be viewed on retina and non-retina displays. Fonts are 
 especially sensitive to size depending on the target display. Setting a 
@@ -55,12 +55,12 @@ custom font size can help manage the difference. It is often best to
 create a chart device for your preferred display, duplicate it, and then 
 adjust the font settings for the other display resolution.
 
-    - *Legend?*  
+    - *Display Legend?*  
 Check this box to include a legend in your chart. Note that if you also 
 have X Axis labels (see below) the axis label will be suppressed when the 
 legend is turned on (both would try to vie for the same real estate.
 
-    - *Title*  
+    - *Chart Title*  
 your chart title can be any valid string (including unicode characters). 
 If you would prefer not to have a title associated with your chart, leave 
 the field blank. If you enter 'None', your chart will literally have None 
@@ -72,22 +72,22 @@ the axis controls area contains settings for the X and Y axes.
     - *X Axis Controls*  
 controls that affect the horizontal X axis:
 
-    - *Grid*
+    - *Display Grid?*
 the grid control specifies whether a vertical grid will be applied to the 
 chart. If enabled, a vertical line will be charted at every major tick. 
 Note that the style of grid line is established within the plugin 
 preferences dialog.
+
+    - *Format*
+the format control specifies the format of the label that will be applied 
+to the major tick marks along the X axis. Choose the label that makes the 
+most sense for your particular case.
 
     - *Label*
 the axis title control specifies the label that will be applied to the X 
 axis. Note that if the chart's legend has been enabled (see above) the 
 label entered here will be suppressed (both will fight for the same real 
 estate).
-
-    - *Format*
-the format control specifies the format of the label that will be applied 
-to the major tick marks along the X axis. Choose the label that makes the 
-most sense for your particular case.
 
     - *Scale*
 the scale control specifies how often a major tick mark will be placed on 
@@ -97,7 +97,7 @@ tick mark will be placed at the start of a new day.
 - *Y Axis Controls*  
 controls that affect the vertical Y axis:
 
-    - *Grid*  
+    - *Display Grid?*  
 the grid control specifies whether a horizontal grid will be applied to 
 the chart. If enabled, a horizontal line will be charted at every major 
 tick. Note that the style of grid line is established within the plugin 
@@ -115,7 +115,7 @@ is specified, the plugin will manage the lower boundary automatically.
 the axis max control will limit the upper boundary of the Y axis. If None 
 is specified, the plugin will manage the upper boundary automatically.
 
-    - *Mirror*  
+    - *Mirror Axis?*  
 if this setting is enabled, the left-side Y axis tick labels (the values) 
 will be mirrored on the Y2 axis.
 
@@ -166,18 +166,14 @@ be plotted on `Y=2` and `Y=3` (by increasing all the observations by
       * 2  
       * 2 + 1
 
-  - *Annotate*  
+  - *Annotate?*  
 annotations will place the value of the data point as a label on the 
 chart (for each observation). Caution - use this setting sparingly as 
 too many annotations make for ugly charts.
 
-  - *Fill*  
+  - *Fill?*  
 if enabled, the fill control will cause the area under the line to be 
 filled with the same color as the line color (but with some transparency.
-
-  - *Color*  
-the line color dropdown list specifies the color that you would like for 
-each line.
 
   - *Legend Label*  
 any text included here will be used as the legend label for this line. The 
@@ -185,7 +181,11 @@ field must be empty for the default label to be used. Entering a space
 here will cause no label to be displayed (technically, a space will be 
 displayed).
 
-  - *Style*  
+  - *Line Color*  
+the line color dropdown list specifies the color that you would like for 
+each line.
+
+  - *Line Style*  
 the line style dropdown list specifies the type of line that you would 
 like for each line.
 
@@ -197,17 +197,27 @@ marker. Custom marker colors are supported.
 if a marker is desired for each observation, select the style from the 
 dropdown list.
 
-  - *Plot Min*  
+  - *Plot Min?*  
 If enabled, the plot min control will put a horizontal line on the chart 
 at the minimum value. Note that this will be the minimum value of the 
 data reflected in the chart, and not necessarily the minimum value of the 
 data contained within the CSV file.
 
-  - *Plot Max*  
+  - *Plot Max?*  
 If enabled, the plot max control will put a horizontal line on the chart 
 at the maximum value. Note that this will be the maximum value of the 
 data reflected in the chart, and not necessarily the maximum value of 
 the data contained within the CSV file.
+
+  - *Plot Best Fit?*  
+If enabled, the plot best fit control will put a "horizontal" line on the chart 
+that approximates the best fit for the data displayed. Use this control to 
+identify general trend in the data (i.e, generally increasing will show an
+upward-sloping line.)
+
+  - *Suppress Line?*  
+When this box is ticked, the line will not be displayed in the plot.  All 
+settings will be retained, the line will merely be hidden from view.
 
 - *Custom Line Segments*  
 Custom line segments allow you to add extra lines to a chart. Custom 
@@ -229,7 +239,7 @@ been enabled in the Advanced Settings dialog.
         (see [10-day Forecast ](img/img_chart_10_day_forecast.png) 
         sample image).
 
-  - *Line Style*  
+  - *Style*  
         Click on the line style dropdown list to specify the type of line 
         that you would like for your custom line segment.
 
