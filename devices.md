@@ -69,32 +69,32 @@ as its title.
 - *Axis Controls*  
 the axis controls area contains settings for the X and Y axes.
 
-    - *X Axis Controls*  
+    - *X Axis Controls*    
 controls that affect the horizontal X axis:
 
-    - *Display Grid?*
+    - *Display Grid?*  
 the grid control specifies whether a vertical grid will be applied to the 
 chart. If enabled, a vertical line will be charted at every major tick. 
 Note that the style of grid line is established within the plugin 
 preferences dialog.
 
-    - *Format*
+    - *Format*  
 the format control specifies the format of the label that will be applied 
 to the major tick marks along the X axis. Choose the label that makes the 
 most sense for your particular case.
 
-    - *Label*
+    - *Label*  
 the axis title control specifies the label that will be applied to the X 
 axis. Note that if the chart's legend has been enabled (see above) the 
 label entered here will be suppressed (both will fight for the same real 
 estate).
 
-    - *Scale*
+    - *Scale*  
 the scale control specifies how often a major tick mark will be placed on 
 your chart. For example, if you choose one tick per day (Every Day) a new 
 tick mark will be placed at the start of a new day.
 
-- *Y Axis Controls*  
+- *Y Axis Controls*    
 controls that affect the vertical Y axis:
 
     - *Display Grid?*  
