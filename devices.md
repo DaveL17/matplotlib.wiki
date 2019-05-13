@@ -28,7 +28,10 @@ Here, we just enter the full name of the chart--something like:
 main plugin configuration dialog.
 
 - *Refresh Interval*  
-How frequently the plugin will generate a new chart.
+How frequently the plugin will generate a new chart. Note that the default 
+choice is marked with a star (this applies to most of the drop-down list 
+items throughout the plugin). You are obviously free to pick something else, 
+but this makes it easier to revert to the default should you want to do that.
 
 - *Chart Controls*
     - *Use Size 2?*  
@@ -303,20 +306,29 @@ are good for plotting wind direction [Sample](img/img_chart_wind_direction.png).
 
 ### Weather Forecast Charts
 - *10 Day Forecast Chart*  
-These charts are designed to work directly (and only) with WUnderground 
-Plugin 10 Day Forecast devices (see below). [Sample](img/img_chart_10_day_forecast.png)
+These charts are designed to work directly (and only) with Fantastic Weather 
+Plugin and WUnderground Plugin 10 Day Forecast devices (see below). 
+[Sample](img/img_chart_10_day_forecast.png)
 
 - *24 Hour Forecast Chart*  
-These charts are designed to work directly (and only) with WUnderground 
-Plugin 24 Hour Forecast devices. There is an additional feature for the 
-24 Hour Forecast device to (optionally) display daylight hours. If enabled, 
-the plot will include shaded areas for daylight hours. [Sample](img/img_chart_24_hour_forecast.png)
+These charts are designed to work directly (and only) with Fantastic Weather 
+Plugin and WUnderground Plugin 24 Hour Forecast devices. There is an additional 
+feature for the 24 Hour Forecast device to (optionally) display daylight hours. 
+If enabled, the plot will include shaded areas for daylight hours. 
+[Sample](img/img_chart_24_hour_forecast.png)
 
 Some fields require a valid value or the value 'None'. For example, a 
 custom width value must either be a valid value in pixels or None. A 
 blank will cause an error. If there's a problem, the plugin will try to 
 fix the error for you. Other things can be blank -- like a title -- 
 because entering 'None' will generate a title 'None'.
+
+***Important!***  
+Although the Matplotlib Plugin is currently designed to work with the
+WUnderground Plugin 24 Hour and 10 Day Forecast devices, the WUnderground 
+Plugin has been deprecated and the support for WUnderground data will 
+likely be removed in the future. You are strongly encouraged to move to 
+the Fantastic Weather Plugin as soon as possible. 
 
 ***Important!***  
 Note that any changes made to the settings for a particular charting 
