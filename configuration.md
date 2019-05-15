@@ -47,11 +47,11 @@ settings.
 - *Debugging*  
   The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 
 facility. The default for logging is "Warning" which will alert you only to 
-issues that you may want to address. Select "Informational Messages" to see 
-select notifications of plugin activity. The logging levels are inclusive 
-of "higher" levels. In other words, if you set the level to Informational 
-Messages, you'll also receive all Warnings, Errors and Critical messages.
-The plugin also has a setting called "Verbose Logging" which enables 
-additional logging information to be written to the plugin log file (not 
-the Indigo Event Log window).
-
+issues that you may want to address (this is the recommended setting if
+everything seems to be running smoothly). Select "Informational Messages" 
+to see select notifications of plugin activity. The logging levels are 
+inclusive of "higher" levels. In other words, if you set the level to 
+Informational Messages, you'll also receive all Warnings, Errors and 
+Critical messages. The plugin also has a setting called "Verbose Logging" 
+which enables additional logging information to be written to the plugin 
+log file (not the Indigo Event Log window).

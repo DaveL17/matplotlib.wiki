@@ -12,7 +12,7 @@ in its original size, click the "View Full Size" link.
 [View Full Size](img/img_chart_line.png)
 
 #### Line With Adjustment Factor
-![Line Chart with Adustment Factor](img/img_chart_binary_line.png)  
+![Line Chart with Adjustment Factor](img/img_chart_binary_line.png)  
 [View Full Size](img/img_chart_binary_line.png)
 
 #### Multiline
