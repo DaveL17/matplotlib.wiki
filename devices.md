@@ -246,6 +246,10 @@ been enabled in the Advanced Settings dialog.
         Click on the line style dropdown list to specify the type of line 
         that you would like for your custom line segment.
 
+### Area Charts
+Area chart devices are like line charts, except the data points are 
+charted with the values as cumulative. [Sample](img/img_chart_area.png)
+
 ### Bar Charts
 Bar chart devices are like line charts, except the data points are 
 charted with typical bars. These chart types are typically better for 
@@ -322,6 +326,16 @@ custom width value must either be a valid value in pixels or None. A
 blank will cause an error. If there's a problem, the plugin will try to 
 fix the error for you. Other things can be blank -- like a title -- 
 because entering 'None' will generate a title 'None'.
+
+### Weather Forecast Composite Charts
+These charts are designed to work directly (and only) with Fantastic Weather
+Plugin and WUnderground Plugin daily and hourly forecast devices. The Weather
+Forecast Composite chart combines standard forecast elements into a single
+(composite) chart. Elements can be added or removed from the composite chart
+and it will adjust its size to accommodate the changes. A special note about 
+the wind vector arrows -- these reflect the direction the wind is blowing (not
+the direction the wind is coming from as is typical for wind data.)
+[Sample](img/img_chart_forecast_composite.png)
 
 ***Important!***  
 Although the Matplotlib Plugin is currently designed to work with the
