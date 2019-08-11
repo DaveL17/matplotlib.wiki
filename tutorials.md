@@ -99,7 +99,7 @@ Paste the following code into the scripting window:
 import os
 import datetime
 
-data_file = "/Users/dave/Dropbox/Indigo Logs/dehumidifier.csv"
+data_file = "/path/to/datafile/dehumidifier.csv"
 heading = "dehumidifier"
 
 if not os.path.isfile(data_file):
