@@ -1,5 +1,6 @@
 Presently, the plugin contains functionality for several charting devices including:
 
+- [Area Chart](#area-charts)
 - [Bar Chart](#bar-charts)
 - [Battery Health Chart](#battery-health)
 - [Calendar](#calendar-graphics)
@@ -267,8 +268,8 @@ level or a "warning" level based on the percentage of life remaining (there
 is a default setting of 10 and 5 percent respectively.) [Sample](img/img_chart_battery.png)
 
 ### Calendar Graphics
-Calendar devices are used to create images that represent a typical 
-calendar month for display on control pages.
+Calendar devices are used to create images that represent a typical calendar 
+month for display on control pages.
 
 ### Line Charts
 Line charts are one of the most basic of the chart types. They present data

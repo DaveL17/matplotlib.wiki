@@ -24,7 +24,14 @@ seconds). The default value is 900 (refresh every 15 minutes).
 
 The duration limit is applied before the observations limit is applied.
 
-To use different limits for other data, create another CSV Engine device.
+To use different limits for other data, create another CSV Engine device. It
+is highly recommended that you only create additional CSV Engine devices when
+you want to use different settings for observations, duration and refresh 
+intervals. In other words, all CSV data sources that you want set to 300/72/900
+should be managed with the same CSV Engine device. It can be helpful to make a
+notation in the individual CSV Engine device name (or notes field) to remind
+yourself of the settings for that individual engine (for example, "CSV Engine 
+300 obs/72 hours/15 minutes").
 
 #### Add Data Item  
 For each data element, you must add three things: a title, a Data Source 

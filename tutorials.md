@@ -107,8 +107,7 @@ if not os.path.isfile(data_file):
         outfile.write(u"{0},{1}\n".format("timestamp", heading))
 
 with open(data_file, 'a') as outfile:
-    outfile.write(u"{0},{1}\n".format(datetime.datetime.now(), 'False'))
-    
+    outfile.write(u"{0},{1}\n".format(datetime.datetime.now(), 'False'))    
 ```
 
   A few notes about the Python script. The first group of lines set the 
@@ -232,4 +231,3 @@ or add units:
 | 50% | 50 |
 | 75% | 75 |
 | 100% | 100 |
-

@@ -10,8 +10,8 @@ includes a facility to create necessary CSV data for display.
 charts at once.
 - Customize individual charts with markers, annotations, minimums and 
 maximums, and user-defined constants.
-- Chart types Include: Line Charts, Bar Charts, Polar Charts, Multiline 
-Text Charts, Scatter Charts, and weather plugin Charts.
+- Chart types Include: Area, Bar, Line Polar, Multiline Text, Scatter, and 
+Weather Charts.
 - Chart data that is created with the plugin, or incorporate your own 
 (CSV).
 - Charts update automatically.

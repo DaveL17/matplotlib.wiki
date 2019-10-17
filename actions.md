@@ -11,12 +11,15 @@ the selected CSV Engine device. The device must be set to "Manual Refresh Only".
 with the selected CSV Engine device. The device must be set to "Manual Refresh Only".
 
 - *Redraw Chart*  
+![Device Configuration](img/img_action_redraw_chart.png)
 Invoking this action item will cause a single specified chart to refresh its 
 image. It will not cause a new CSV data observation to be saved.
 
   This action does not have a configuration dialog.
 
 - *Redraw All Charts*  
+![Device Configuration](img/img_action_redraw_all_charts.png)
+
 Invoking this action item will cause all chart devices to refresh their 
 images. It will not cause new CSV data observations to be saved (reloading the 
 plugin to redraw the charts will cause a new observation to be saved).

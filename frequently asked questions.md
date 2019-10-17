@@ -4,7 +4,7 @@ the plugin doesn't require access to the Internet in order to function;
 however, some features--like the software version update check--do require 
 Internet access.
 
-#### I downloaded the latest build of the plugin from GitHub and it broke my system. What gives?
+#### I downloaded the latest build of the plugin from the GitHub repo and it broke my system. What gives?
 
 it is highly recommended that you always obtain the latest version of the plugin 
 from the Indigo Plugin Store. GitHub builds that have not been officially released 

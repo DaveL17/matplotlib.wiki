@@ -1,6 +1,6 @@
 The Matplotlib plugin requires system resources that should be available with basic OS X 
 installations, and should run "out of the box". I can't guarantee compatibility with newer 
-versions of the resources listed below,
+versions of the resources listed below.
 
 | Resource | Version|
 |---|---|

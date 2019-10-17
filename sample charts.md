@@ -3,6 +3,10 @@ Note that GitHub may resize the images below as needed
 for your browser and resolution. In order to see the image 
 in its original size, click the "View Full Size" link.
 
+#### Area
+![Calendar Chart](img/img_chart_area.png)  
+[View Full Size](img/img_chart_area.png)
+
 #### Calendar
 ![Calendar Chart](img/img_chart_calendar.png)  
 [View Full Size](img/img_chart_calendar.png)
