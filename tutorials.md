@@ -3,8 +3,10 @@
 [Using Adjustment Factors](#using-adjustment-factors)  
 [Using Custom Axis Labels](#using-custom-axis-labels)  
 [Using Contextual Chart Control](#using-contextual-charts)  
-[Apply Theme Action](#apply-theme-action)    
+[Apply Theme Action](#apply-theme-action)  
+  
 ---
+
 ### Color Palettes 
 One key to making good-looking charts is to select an appealing color
 palette. 
@@ -56,6 +58,7 @@ never ending, very "enthusiastic" debate about color selection out there. If
 you stick to colors that you like, none of that matters.
 
 ---
+
 ### Creating Custom CSV Data
 The CSV Engine device works well for taking snapshots of data at routine
 intervals (I have mine set to log every 15 minutes).  However, sometimes
@@ -68,7 +71,9 @@ all changes to a device--including using Indigo's built-in SQL Logger
 plugin--the benefit of the following method is that *you have a greater 
 level of control over the conditions governing when the logging takes 
 place.* 
+
 ---
+
 #### Example - Logging a Dehumidifier
 I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
 The Smart Switch reads power usage, so I can use that to determine whether 
@@ -129,7 +134,9 @@ of 'false'. Be sure to save your changes.
 *Important Note:* this script will continue to write to this file without 
 any consideration to the total number of observations within the file. So, over 
 time, the number of observations could become quite large.
+
 ---
+
 ### Using Adjustment Factors  
 You can elect to use a chart adjustment factor to allow multiple
 sources to be displayed on the same chart with finer-grained control 
@@ -158,7 +165,9 @@ transformation to the data to be charted:
 
 These transformations are applied in real time and do not change 
 the underlying data.
+
 ---
+
 ### Using Custom Axis Labels    
 Matplotlib helpfully tries to set axis ticks and labels for us. 
 However, sometimes, its best guess isn't good enough and you might find 
@@ -226,7 +235,9 @@ or add units:
 | 50% | 50 |
 | 75% | 75 |
 | 100% | 100 |
+
 ---
+
 ### Using Contextual Charts  
 With a bit of creativity, you can extend the features of the Matplotlib 
 plugin using Indigo. For example, you can change the appearance of a
@@ -267,6 +278,7 @@ Simple!
 `(Thanks to forum user Autolog for the idea!)`
 
 ---  
+
 ### Apply Theme Action
 The "Apply Theme Action" is used to replace the default color 
 settings currently in effect. When used, the settings made through 
