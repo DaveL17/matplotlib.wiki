@@ -245,23 +245,15 @@ runs 24/7. As you can see, the energy usage is fairly constant. If
 something should go wrong with the pump causing it's energy usage to 
 change dramatically, I might want the chart to look different. 
 
-Once the chart settings are where you would like them, create a 
-duplicate image device. Then, change the settings of the duplicate 
-device to your "alert" settings. For example, you might set the line 
-color to be red to display the alert status. *Important Note:* ***LEAVE 
-THE CHART FILENAME THE SAME*** (so that both devices write to the same 
-chart image file.)
+Once the chart settings are where you would like them, create an action 
+group to control the image creation. Based on your triggers and conditionals, 
+create the following steps:
+- change the Matplotlib theme to your alert theme.
+- redraw the chart.
+- change the Matplotlib theme back to your regular theme.
 
-The next step is to create two triggers that will have the 
-responsibility of updating the chart image. For this example, both 
-triggers will fire when the tracked element changes. The first trigger 
-will refresh the chart when energy usage is greater than some value 
--- for this example, we'll say 150W. This trigger will cause the 
- chart image to be refreshed into its "normal" state . The second 
-trigger will cause the chart image to be refreshed into its "alert" state.
-This will be when energy usage becomes less than 150W. (Ignore the 
-fact that my pump data in this example didn't ***literally*** drop 
-below 150W -- that would be bad and I don't want that.)
+Be sure to create a companion action group that creates the image with its
+normal properties.
 
 ![Pump Energy Chart](img/img_chart_energy_pump.png)  
 [View Full Size](img/img_chart_energy_pump.png)
