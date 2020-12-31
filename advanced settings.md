@@ -16,11 +16,6 @@ ignored (the settings will be retained and hidden). If selected, the
 chart's Y axis will be expanded to ensure that the custom value is always 
 visible.
 
-### Enable Snappy Menus  
-if selected, this will cause all expandable menu sections to be minimized 
-when first opened, even if they were left expanded when the dialog was 
-last closed.
-
 ### Force Origin Lines  
 For a clean look, the plugin default is to plot "invisible" origin lines 
 when charts contain both positive and negative values. Enable this 
