@@ -87,10 +87,10 @@ created two Indigo Triggers: one for 'running' and one for 'not running'.
 <kbd>Trigger Condition</kbd> Optional.  
 <kbd>Trigger Action</kbd> Execute Script - Embedded Python    
 
-![Trigger](img/img_tutorial_customCSV_trigger.png)
+![Trigger](img/img_tutorial_customCSV_trigger.png)  
 [View Full Size](img/img_tutorial_customCSV_trigger.png)
 
-![Action](img/img_tutorial_customCSV_action.png)
+![Action](img/img_tutorial_customCSV_action.png)  
 [View Full Size](img/img_tutorial_customCSV_action.png)
 
 Paste the following code into the scripting window:
@@ -161,7 +161,7 @@ transformation to the data to be charted:
 |Y Axis Range | 0-9 |  
 
 ![Line Chart with Adjustment](img/img_chart_binary_line.png)  
-[View Full Size](img/img_chart_binary_line.png)
+[View Full Size](img/img_chart_binary_line.png)  
 
 These transformations are applied in real time and do not change 
 the underlying data.
