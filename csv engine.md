@@ -2,6 +2,7 @@
 | CSV Engine Configuration Dialog |
 |---|
 | ![Configuration](img/img_csvConfig.png) |
+
 CSV Data - Once you set and save your overall plugin settings, the next 
 thing that you might want to do is generate some data for your charts. This 
 is done using the plugin's built-in CSV Data Engine device type. To 
