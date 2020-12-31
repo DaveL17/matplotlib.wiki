@@ -48,14 +48,14 @@ green) so the yellow color I use is `#FFFF00`. You get the idea.  After that,
 I try to find something discrete steps between two colors.  For example, to get
 orange, I use `#FF7F00`  (full red, "half" green, no blue)--the value 7 is the 
 middle of the green scale 00 through FF. How many combinations are there? A 
-lot. (If memory serves, it's 6 digits with 16 choices or `16^6 = 16,777,216`.
+lot. (If memory serves, it's 6 digits with 16 choices or `16^6 = 16,777,216`.  
 
 Play with the color values in the color picker. While this may seem complex
 at first, it's really quite simple once you get the hang of it. There is a 
 never ending, very "enthusiastic" debate about color selection out there. If 
 you stick to colors that you like, none of that matters.
 ---
-### Creating Custom CSV Data  
+### Creating Custom CSV Data
 The CSV Engine device works well for taking snapshots of data at routine
 intervals (I have mine set to log every 15 minutes).  However, sometimes
 you may wish to have more granular logging to track the exact times that
