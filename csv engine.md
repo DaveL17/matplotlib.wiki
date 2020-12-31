@@ -1,14 +1,12 @@
+### CSV Engine
 | CSV Engine Configuration Dialog |
 |---|
 | ![Configuration](img/img_csvConfig.png) |
-
-### CSV Engine
 CSV Data - Once you set and save your overall plugin settings, the next 
 thing that you might want to do is generate some data for your charts. This 
 is done using the plugin's built-in CSV Data Engine device type. To 
 establish your CSV Engine, create a new Indigo Device, select Matplotlib 
 as the device type and CSV Engine as the device model.
-
 
 #### Overall Settings
 There are three settings that affect every CSV data element that is 
@@ -37,7 +35,7 @@ yourself of the settings for that individual engine (for example, "CSV Engine
 For each data element, you must add three things: a title, a Data Source 
 (Device or variable), and a device state (or variable value).
 
-  To add your first data element, enter the Title and then select the 
+To add your first data element, enter the Title and then select the 
 appropriate Data Source (Device or Variable) from the dropdown menu. You 
 can limit the number of items that appear in the Data Source menu by using 
 the Filter tool. The Data dropdown list will then be automatically populated 
@@ -50,7 +48,7 @@ may not be suited to charting (like text strings).
 that things you add are not fully committed until you hit the save button.
 
 #### Edit Data Item
-  Use the second configuration area to modify or delete existing data 
+Use the second configuration area to modify or delete existing data 
 elements. Select the item that you want to modify from the Item List 
 dropdown and the fields below will populate with information about the 
 data element. You can change any or all of the information fields as 

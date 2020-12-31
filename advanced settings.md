@@ -1,14 +1,13 @@
-# ![Advanced Settings](img/img_advancedConfig.png)
+##Advanced Settings
+![Advanced Settings](img/img_advancedConfig.png)
 
-Advanced Settings
-
-- *Enable Custom Line Segments*  
+### Enable Custom Line Segments  
 If enabled, this setting will allow you to plot custom lines on charts at 
 user-specified values and with user-defined colors. This feature is useful 
 if you want to add a freeze warning line to a weather chart, for example. 
 Custom line segments are not available until this setting is enabled.
 
-- *Promote Custom Line Segments*  
+### Promote Custom Line Segments  
 If enabled, chart ranges will be expanded to display custom line segments 
 at all times. If disabled, custom line segments will only be displayed if 
 they are within range of plotted data. Adds controls to plot user-defined 
@@ -17,12 +16,12 @@ ignored (the settings will be retained and hidden). If selected, the
 chart's Y axis will be expanded to ensure that the custom value is always 
 visible.
 
-- *Enable Snappy Menus*  
+### Enable Snappy Menus  
 if selected, this will cause all expandable menu sections to be minimized 
 when first opened, even if they were left expanded when the dialog was 
 last closed.
 
-- *Force Origin Lines*  
+### Force Origin Lines  
 For a clean look, the plugin default is to plot "invisible" origin lines 
 when charts contain both positive and negative values. Enable this 
 setting to force origin lines to be displayed. If selected, the chart's Y 

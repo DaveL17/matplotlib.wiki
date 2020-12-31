@@ -37,8 +37,12 @@ except Exception as err:
 
 The return is a dictionary that will contain information about the 
 success/failure of the API call. Presently, there are two items in the 
-return: 'success' and 'message'. 'success' will either be True or False 
-which can be used to detect whether the call to the plugin was a success.
+return: 'success' and 'message'. 
+
+- 'success' (bool)
+  can be used to detect whether the call to the plugin was a success.
+- 'message' (unicode string):  
+  will be either 'Success' or traceback information.
 
 For help interacting with Matplotlib directly, try the 
 [matplotlib documentation](http://matplotlib.org/contents.html#). 

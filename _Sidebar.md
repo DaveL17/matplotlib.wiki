@@ -14,7 +14,7 @@
 [privacy](https://github.com/DaveL17/matplotlib/wiki/privacy)  
 [requirements](https://github.com/DaveL17/matplotlib/wiki/requirements)  
 [sample charts](https://github.com/DaveL17/matplotlib/wiki/sample_charts)  
-[scripting](https://github.com/DaveL17/matplotlib/wiki/scripting)  
+[scripting (API)](https://github.com/DaveL17/matplotlib/wiki/scripting)  
 [style sheets](https://github.com/DaveL17/matplotlib/wiki/style_sheets)  
 [triggers](https://github.com/DaveL17/matplotlib/wiki/triggers)  
 [testimonials](https://github.com/DaveL17/matplotlib/wiki/testimonials)  

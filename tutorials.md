@@ -2,12 +2,14 @@
 [Creating Custom CSV Data](#creating-custom-csv-data)  
 [Using Adjustment Factors](#using-adjustment-factors)  
 [Using Custom Axis Labels](#using-custom-axis-labels)  
-
+[Using Contextual Chart Control](#using-contextual-charts)  
+[Change Chart Colors Action](#change-chart-colors-action)  
+---
 ### Color Palettes 
-  One key to making good looking charts is to select an appealing color
+One key to making good-looking charts is to select an appealing color
 palette. 
 
-  There is a ton of information online about color selection and this is one 
+There is a ton of information online about color selection and this is one 
 area where you'll often find that a palette that looks good to one person will 
 offend another. You should definitely use whatever looks good to you.  When 
 you look under the hood, the plugin uses the standard RGB color value -- 
@@ -18,7 +20,7 @@ recommended that you find one method within the tool to set your colors and
 stick  with that.  Some people prefer to use the Crayon view. I prefer the 'RGB
 Sliders' control and I enter the RGB code into the 'Hex Color #' field.
 
-  The RGB hex color code has two digits per color: `#RRGGBB` (the color picker 
+The RGB hex color code has two digits per color: `#RRGGBB` (the color picker 
 tool takes care of the hashtag bit.) The values for each color are bounded by 
 the numbers 0-9 and A-F. The values range from 0-F with 0 (zero) being no 
 color and F being full color. In other words, a red value (the first two 
@@ -37,7 +39,7 @@ factors directly into the colors I use and how I pick them.
 | Blue: | `#0000FF`|
 | White: | `#FFFFFF`|
 
-  Note the F's in the values above. These colors are nice and contrasty, but 
+Note the F's in the values above. These colors are nice and contrasty, but 
 you may find that you need more options than this. Then it's a matter of 
 taste, but I like to use the inherent math for balance. Using the range: 
 `0-1-2-3-4-5-6-7-8-9-A-B-C-D-E-F`, there are 16 potential values for each 
@@ -48,13 +50,13 @@ orange, I use `#FF7F00`  (full red, "half" green, no blue)--the value 7 is the
 middle of the green scale 00 through FF. How many combinations are there? A 
 lot. (If memory serves, it's 6 digits with 16 choices or `16^6 = 16,777,216`.
 
-  Play with the color values in the color picker. While this may seem complex
+Play with the color values in the color picker. While this may seem complex
 at first, it's really quite simple once you get the hang of it. There is a 
 never ending, very "enthusiastic" debate about color selection out there. If 
 you stick to colors that you like, none of that matters.
-
+---
 ### Creating Custom CSV Data  
-  The CSV Engine device works well for taking snapshots of data at routine
+The CSV Engine device works well for taking snapshots of data at routine
 intervals (I have mine set to log every 15 minutes).  However, sometimes
 you may wish to have more granular logging to track the exact times that
 certain events take place or to log every change to a device. This is a
@@ -65,9 +67,9 @@ all changes to a device--including using Indigo's built-in SQL Logger
 plugin--the benefit of the following method is that *you have a greater 
 level of control over the conditions governing when the logging takes 
 place.* 
-
-#### Example - Logging a Dehumidifier  
-  I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
+---
+#### Example - Logging a Dehumidifier
+I have my basement dehumidifier plugged into an Aeotec Smart Switch 6.
 The Smart Switch reads power usage, so I can use that to determine whether 
 the dehumidifier is running or idle based on the power being consumed. When 
 running, the dehumidifier uses approximately 80 Watts, so I decided to 
@@ -75,22 +77,14 @@ consider any draw greater than 75 Watts to be 'on' and any draw less than
 75 Watts to be 'off'. To log the change in the dehumidifier's state, I 
 created two Indigo Triggers: one for 'running' and one for 'not running'.
 
-* Trigger: 
-    * **Name:** "Dehumidifier - Off State"
-    * **Type:** Device State Changed
-    * **Device:** Basement - Dehumidifier
-    * Current Load (Watts)
-    * Becomes Less Than 75.
-* Condition
-    * (I used no conditions)
-* Actions:
-    * Execute Script (Script and File Actions)
-    * Embedded Python
+<kbd>Trigger Criteria</kbd> Basement Dehumidifier Load Becomes less than 75   
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Execute Script - Embedded Python    
 
-![Trigger](img/img_tutorial_customCSV_trigger.png)  
+![Trigger](img/img_tutorial_customCSV_trigger.png)
 [View Full Size](img/img_tutorial_customCSV_trigger.png)
 
-![Action](img/img_tutorial_customCSV_action.png)  
+![Action](img/img_tutorial_customCSV_action.png)
 [View Full Size](img/img_tutorial_customCSV_action.png)
 
 Paste the following code into the scripting window:
@@ -110,33 +104,33 @@ with open(data_file, 'a') as outfile:
     outfile.write(u"{0},{1}\n".format(datetime.datetime.now(), 'False'))    
 ```
 
-  A few notes about the Python script. The first group of lines set the 
+A few notes about the Python script. The first group of lines set the 
 environment variables for the script--where to write the data, and a 
 column heading for the data file. The second group of lines will check to 
 determine if a valid file exists for the data to be stored and will create 
 the file if it doesn't exist. The third group of lines will write the actual 
 data to be logged.
 
-  You will need to change a couple lines to fit your installation:
-1. data_file (change this to point to your folder and filename). To use the 
+You will need to change a couple lines to fit your installation:
+1) data_file (change this to point to your folder and filename). To use the 
 resulting data in the matplotlib plugin, you should save the file to the 
 same folder where your other CSV data reside.
-1. heading (change this to something appropriate for your needs.)
+1) heading (change this to something appropriate for your needs.)
 
-  When the power draw becomes less than 75 Watts, the script writes a 
+When the power draw becomes less than 75 Watts, the script writes a 
 timestamp and 'false' to indicate the dehumidifier is not running.
 
-  Once you've saved the Trigger, duplicate it and change the
+Once you've saved the Trigger, duplicate it and change the
 trigger's name to 'Dehumidifier - On State', change 'Becomes Less Than' to
 'Becomes Greater Than', and change the Python script to write 'true' instead 
 of 'false'. Be sure to save your changes.
 
-  *Important Note:* this script will continue to write to this file without 
+*Important Note:* this script will continue to write to this file without 
 any consideration to the total number of observations within the file. So, over 
 time, the number of observations could become quite large.
-
+---
 ### Using Adjustment Factors  
-  You can elect to use a chart adjustment factor to allow multiple
+You can elect to use a chart adjustment factor to allow multiple
 sources to be displayed on the same chart with finer-grained control 
 over how the data are displayed. For example, the following chart 
 displays four binary data elements. Each has values of 0 or 1 so 
@@ -161,11 +155,11 @@ transformation to the data to be charted:
 ![Line Chart with Adjustment](img/img_chart_binary_line.png)  
 [View Full Size](img/img_chart_binary_line.png)
 
-  These transformations are applied in real time and do not change 
-the underlying data
-
+These transformations are applied in real time and do not change 
+the underlying data.
+---
 ### Using Custom Axis Labels    
-  Matplotlib helpfully tries to set axis ticks and labels for us. 
+Matplotlib helpfully tries to set axis ticks and labels for us. 
 However, sometimes, its best guess isn't good enough and you might find 
 your axis labelled with values like (0, 0, 1, 1, 2, 2). You can often 
 adjust the precision setting of the scale to a finer level and fix that 
@@ -173,7 +167,7 @@ condition. However, you can also elect to use custom labels on the Y
 axis of select chart types. This gives you greater control over how 
 your axis will appear. 
 
-  For example, consider the following wind direction chart:
+For example, consider the following wind direction chart:
 
 ![Wind Direction Chart](img/img_chart_wind_direction.png)  
 [View Full Size](img/img_chart_wind_direction.png)
@@ -181,13 +175,13 @@ your axis will appear.
 Note the labels on the Y axis connoting direction. In this case, the 
 data being plotted are compass directions in degrees (0-360). 
 
-  To change the Y axis labels, go into the device settings and tick 
+To change the Y axis labels, go into the device settings and tick 
 the Y axis controls group if it's not already displayed. 
 
 ![Custom Tick Labels](img/img_custom_ticks.png)  
 [View Full Size](img/img_custom_ticks.png)
 
-  In this instance, we want five marks on the Y axis to represent 
+In this instance, we want five marks on the Y axis to represent 
 compass degree direction values of 0, 90, 180, 270, and 360. Add 
 corresponding custom labels int the 'Tick Labels' field. Note that 
 the number of tick labels and the number of tick locations must be 
@@ -203,7 +197,7 @@ to be charted.
 | E | 90 |
 | N | 0 |
 
-  You can also use this feature to force your charts to display 
+You can also use this feature to force your charts to display 
 Y axis values in a preferred way. For example, for a relative 
 humidity chart, you might set the Y axis min/max to be 0 - 100 
 but you also might only want four Y axis labels:
@@ -231,3 +225,114 @@ or add units:
 | 50% | 50 |
 | 75% | 75 |
 | 100% | 100 |
+---
+### Using Contextual Charts  
+With a bit of creativity, you can extend the features of the Matplotlib 
+plugin using Indigo. For example, you can change the appearance of a
+chart based on a specific context or event. You might
+want a darker theme for nighttime or change the overall look of a 
+chart based on a particular condition in order to highlight that 
+condition visually. In this example, we will be referring to a chart 
+that displays the energy used by a pump motor (which, in this 
+example) should be relatively constant over time.
+
+First, create your chart as you would like it to appear in the chart 
+image. *Important Note:* Be sure to set the image 
+refresh frequency to ***MANUAL***.
+
+The pump in this example typically uses about 180 watts of energy and 
+runs 24/7. As you can see, the energy usage is fairly constant. If 
+something should go wrong with the pump causing it's energy usage to 
+change dramatically, I might want the chart to look different. 
+
+Once the chart settings are where you would like them, create a 
+duplicate image device. Then, change the settings of the duplicate 
+device to your "alert" settings. For example, you might set the line 
+color to be red to display the alert status. *Important Note:* ***LEAVE 
+THE CHART FILENAME THE SAME*** (so that both devices write to the same 
+chart image file.)
+
+The next step is to create two triggers that will have the 
+responsibility of updating the chart image. For this example, both 
+triggers will fire when the tracked element changes. The first trigger 
+will refresh the chart when energy usage is greater than some value 
+-- for this example, we'll say 150W. This trigger will cause the 
+ chart image to be refreshed into its "normal" state . The second 
+trigger will cause the chart image to be refreshed into its "alert" state.
+This will be when energy usage becomes less than 150W. (Ignore the 
+fact that my pump data in this example didn't ***literally*** drop 
+below 150W -- that would be bad and I don't want that.)
+
+![Pump Energy Chart](img/img_chart_energy_pump.png)  
+[View Full Size](img/img_chart_energy_pump.png)
+
+![Pump Energy Chart](img/img_chart_energy_pump_alert.png)  
+[View Full Size](img/img_chart_energy_pump_alert.png)
+
+Simple!
+
+`(Thanks to forum user Autolog for the idea!)`
+
+---  
+### Apply Theme Action
+The "Apply Theme Action" is used to replace the default color 
+settings currently in effect. When used, the settings made through 
+the Apply Theme action become the new settings for all charts. Only 
+the settings you change in the action will be changed. Of course, 
+you can (and should) create a Apply Theme action that holds 
+your preferred settings so that you always have the ability to recall 
+them at any time.
+
+#### Example: Daytime / Nighttime Styles
+One way to use the tool is to use different color styles for daytime 
+vs. nighttime. Your daytime style could use a bright background and 
+high contrast colors while your nighttime style could use a black or
+dark gray background and low contrast colors. Then, create a trigger 
+that fires when the variable isDaylight changes (you may already 
+have this trigger defined).
+
+First, we'll create two Change Chart Theme actions that hold your 
+preferences for daytime and nighttime color schemes. For this 
+example, we'll call these:  
+
+<kbd>Apply Theme - Daytime </kbd>
+
+<kbd>Apply Theme - Nighttime </kbd>
+
+Now, we'll create two triggers that will change the theme based on 
+the value of the Indigo system variable <kbd>isDaylight</kbd>  
+
+##### Daytime Trigger
+<kbd>Trigger Criteria</kbd> isDaylight changes to True.  
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Apply Theme Action (daytime theme)  
+
+![Daytime Chart](img/img_chart_bar_stock_daytime.png)
+[View Full Size](img/img_chart_bar_stock_daytime.png)
+
+##### Nighttime Trigger  
+<kbd>Trigger Criteria</kbd> isDaylight changes to False.  
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Apply Theme Action (nighttime theme)  
+
+![Nighttime Chart](img/img_chart_bar_stock_nighttime.png)
+[View Full Size](img/img_chart_bar_stock_nighttime.png)
+
+#### Additional Theme Changes
+This is where the Restore Chart Theme action becomes especially 
+useful. You can invoke additional (intermediate) themes for some 
+reason -- the reason doesn't really matter -- that change your 
+charts' colors. For example, turn the background color red when 
+some condition is triggered. When that condition reverses itself, 
+you want to return the chart theme to its prior state. We may
+not necessarily know which theme was active at the time our 
+'alert theme' was triggered, but fortunately the plugin will 
+remember for us.
+
+<kbd>Trigger Criteria</kbd> Some condition is True  
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Apply Theme Action (alert theme)  
+
+<kbd>Trigger Criteria</kbd> Some condition is False  
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Apply Theme  

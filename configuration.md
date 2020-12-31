@@ -1,34 +1,35 @@
+### Plugin Configuration
 | Plugin Configuration Dialog |
 |:---:|
 | ![Configuration](img/img_pluginConfigDialog.png) |
 
-- *Save Data Files To*  
-  This is where the plugin will look for data to chart. The plugin can plot 
+### Save Data Files To  
+This is where the plugin will look for data to chart. The plugin can plot 
 your CSV data or if you choose, the plugin can create CSV data files for 
 you (more on the data in a bit). The specified folder must be visible to 
 the server at all times.
 
-  **IMPORTANT:**  It is recommended that you choose a location other than
+**IMPORTANT:**  It is recommended that you choose a location other than
 the default location (which is tied to the version of Indigo at the time 
 the plugin was installed.) If you retain this default setting, it may 
 become out of sync when Indigo is later updated.
 
-- *Save Images To*  
-  This is the folder where the plugin will save the image files it creates. 
+### Save Images To  
+This is the folder where the plugin will save the image files it creates. 
 If the default folder is used, the images will be automatically available 
 in the Indigo control page editor.
 
-  **IMPORTANT:**  It is recommended that you choose a location other than
+**IMPORTANT:**  It is recommended that you choose a location other than
 the default location (which is tied to the version of Indigo at the time 
 the plugin was installed.) If you retain this default setting, it may 
 become out of sync when Indigo is later updated.
 
-- *Resolution*  
-  The resolution of the image files (in DPI). The default is 100 and will 
+### Resolution  
+The resolution of the image files (in DPI). The default is 100 and will 
 probably work just fine for most users.
 
-- *Sizes for Rectangular Charts and Square Charts*  
-  The default sizes for each type of chart (in pixels). Square charts only 
+### Sizes for Rectangular Charts and Square Charts  
+The default sizes for each type of chart (in pixels). Square charts only 
 need one value which is used for length and width. There are two size 
 settings for rectangular charts to allow for multiple sizes to be used. 
 Size 1 will be used as the "default" and you can override with size 2 in 
@@ -39,13 +40,13 @@ system-wide dimension settings on a device by device basis. The minimum
 size value is 75 pixels, but that limit can be reduced in a future update 
 if there is demand for smaller chart objects.
 
-- *Chart Properties*  
-  These control the look and feel of your charts. Settings here will apply
+### Chart Properties
+These control the look and feel of your charts. Settings here will apply
 to all charts unless they are overridden by individual chart device 
 settings.
 
-- *Debugging*  
-  The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 
+### Debugging  
+The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 
 facility. The default for logging is "Warning" which will alert you only to 
 issues that you may want to address (this is the recommended setting if
 everything seems to be running smoothly). Select "Informational Messages" 

@@ -42,3 +42,21 @@ has 10 data sources, all 10 data sources will be given the same timestamp
 updating, those sources will be given a new timestamp. (This behavior was 
 added to the plugin at v0.7.23.)
 
+#### Polar charts are not being generated.  What gives?
+
+on later versions of Mac OS, Apple shipped versions of Python, Matplotlib 
+and Numpy that contain bugs that don't allow for polar plots to be 
+generated. Unfortunately, this is a limitation that can't be overcome 
+by plugin.
+
+#### My bar charts are missing bars on each end of the plot when the value of the bar is zero. What gives?
+
+in earlier versions of Matplotlib, there is a known bug that caused 
+these bars to be skipped when the chart is drawn. To have these bars 
+displayed, check the "Display Zero Bars" option.
+
+TLDR;
+If the option is ticked, the plugin sets the underlying value of the 
+zero bars to an infinitesimally small number. This "tricks" Matplotlib 
+into showing the bars. If data labels are displayed, the labels for 
+these bars will still display as zero.
