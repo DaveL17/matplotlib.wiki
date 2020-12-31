@@ -161,7 +161,7 @@ transformation to the data to be charted:
 |Y Axis Range | 0-9 |  
 
 ![Line Chart with Adjustment](img/img_chart_binary_line.png)  
-[View Full Size](img/img_chart_binary_line.png)  
+[View Full Size](img/img_chart_binary_line.png)
 
 These transformations are applied in real time and do not change 
 the underlying data.
@@ -312,7 +312,7 @@ the value of the Indigo system variable <kbd>isDaylight</kbd>
 <kbd>Trigger Condition</kbd> Optional.  
 <kbd>Trigger Action</kbd> Apply Theme Action (daytime theme)  
 
-![Daytime Chart](img/img_chart_bar_stock_daytime.png)
+![Daytime Chart](img/img_chart_bar_stock_daytime.png)  
 [View Full Size](img/img_chart_bar_stock_daytime.png)
 
 ##### Nighttime Trigger  
@@ -320,24 +320,5 @@ the value of the Indigo system variable <kbd>isDaylight</kbd>
 <kbd>Trigger Condition</kbd> Optional.  
 <kbd>Trigger Action</kbd> Apply Theme Action (nighttime theme)  
 
-![Nighttime Chart](img/img_chart_bar_stock_nighttime.png)
+![Nighttime Chart](img/img_chart_bar_stock_nighttime.png)  
 [View Full Size](img/img_chart_bar_stock_nighttime.png)
-
-#### Additional Theme Changes
-This is where the Restore Chart Theme action becomes especially 
-useful. You can invoke additional (intermediate) themes for some 
-reason -- the reason doesn't really matter -- that change your 
-charts' colors. For example, turn the background color red when 
-some condition is triggered. When that condition reverses itself, 
-you want to return the chart theme to its prior state. We may
-not necessarily know which theme was active at the time our 
-'alert theme' was triggered, but fortunately the plugin will 
-remember for us.
-
-<kbd>Trigger Criteria</kbd> Some condition is True  
-<kbd>Trigger Condition</kbd> Optional.  
-<kbd>Trigger Action</kbd> Apply Theme Action (alert theme)  
-
-<kbd>Trigger Criteria</kbd> Some condition is False  
-<kbd>Trigger Condition</kbd> Optional.  
-<kbd>Trigger Action</kbd> Apply Theme  
