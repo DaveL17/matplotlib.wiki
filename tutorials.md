@@ -3,7 +3,7 @@
 [Using Adjustment Factors](#using-adjustment-factors)  
 [Using Custom Axis Labels](#using-custom-axis-labels)  
 [Using Contextual Chart Control](#using-contextual-charts)  
-[Change Chart Colors Action](#change-chart-colors-action)  
+[Apply Theme Action](#apply-theme-action)    
 ---
 ### Color Palettes 
 One key to making good-looking charts is to select an appealing color
