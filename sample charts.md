@@ -7,6 +7,14 @@ in its original size, click the "View Full Size" link.
 ![Calendar Chart](img/img_chart_area.png)  
 [View Full Size](img/img_chart_area.png)
 
+#### Bar Chart (Stock)
+![Bar Chart Stock](img/img_chart_bar_stock_nighttime.png)  
+[View Full Size](img/img_chart_bar_stock_nighttime.png)
+
+#### Bar Chart (Horizontal)
+![Bar Chart Horizontal](img/img_chart_horizontal_bar.png)  
+[View Full Size](img/img_chart_horizontal_bar.png)
+
 #### Calendar
 ![Calendar Chart](img/img_chart_calendar.png)  
 [View Full Size](img/img_chart_calendar.png)
