@@ -41,9 +41,8 @@ size value is 75 pixels, but that limit can be reduced in a future update
 if there is demand for smaller chart objects.
 
 ### Chart Properties
-These control the look and feel of your charts. Settings here will apply
-to all charts unless they are overridden by individual chart device 
-settings.
+Chart properties control the look and feel of your charts. In later versions
+of the plugin, chart properties have been moved to the Theme Manager. 
 
 ### Debugging  
 The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 

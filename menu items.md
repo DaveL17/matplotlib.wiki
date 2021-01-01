@@ -60,3 +60,5 @@ it more broadly.
 Selecting the Theme Manager will open a configuration dialog to
 update and manage various settings that affect of your charts will 
 look.
+  
+![Theme Manager](img/img_theme_manager.png)

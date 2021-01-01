@@ -24,4 +24,3 @@ setting to force origin lines to be displayed. If selected, the chart's Y
 origin line will be displayed when charted values include both positive 
 and negative values. Otherwise, no line will be plotted for the X axis at 
 Y = 0.
-
