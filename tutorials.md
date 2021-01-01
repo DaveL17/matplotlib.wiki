@@ -197,7 +197,7 @@ corresponding custom labels int the 'Tick Labels' field. Note that
 the number of tick labels and the number of tick locations must be 
 equal in order for them to display properly. It's also best for 
 the tick location data to be within the expected range of the data 
-to be charted. 
+to be charted.  
 
 | Label | Location |
 |:---:|:---:|

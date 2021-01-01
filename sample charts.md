@@ -7,6 +7,10 @@ in its original size, click the "View Full Size" link.
 ![Calendar Chart](img/img_chart_area.png)  
 [View Full Size](img/img_chart_area.png)
 
+#### Bar Chart (Flow)
+![Bar Chart Stock](img/img_chart_bar_flow.png)  
+[View Full Size](img/img_chart_bar_flow.png)
+
 #### Bar Chart (Stock)
 ![Bar Chart Stock](img/img_chart_bar_stock_nighttime.png)  
 [View Full Size](img/img_chart_bar_stock_nighttime.png)
