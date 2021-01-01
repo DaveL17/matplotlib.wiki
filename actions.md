@@ -29,4 +29,5 @@ beta feature to change the global chart theme based on an Indigo Action
 item. This feature is used to replace the color preferences currently 
 in use. These changes will affect all charts that use the setting 
 you change. See [this tutorial](tutorials.md#apply-theme-action) 
-for an example of how to use the feature.
+for an example of how to use the feature.  
+![Apply Theme Action](img/img_apply_theme.png)  
