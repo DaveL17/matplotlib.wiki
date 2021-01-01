@@ -1,4 +1,5 @@
-##Advanced Settings
+## Advanced Settings
+
 ![Advanced Settings](img/img_advancedConfig.png)
 
 ### Enable Custom Line Segments  
