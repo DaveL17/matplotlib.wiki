@@ -321,7 +321,8 @@ Device created in the plugin.) The color of the bars that represent each
 device can be controlled to display whether a device has reached a "caution" 
 level or a "warning" level based on the percentage of life remaining (there 
 is a default setting of 10 and 5 percent respectively.)   
-![Sample - Battery Chart](img/img_chart_battery.png)
+![Sample - Battery Chart](img/img_chart_battery.png)  
+[View Full Size](img/img_chart_battery.png)
 
 ### Calendar Graphics
 Calendar devices are used to create images that represent a typical calendar 
@@ -330,15 +331,17 @@ a feature that highlights the current day (see sample). To "disable"
 this feature, simply set the highlight color to the same color as the
 background color.  
 ![Sample - Calendar Chart](img/img_chart_calendar.png)  
-![Sample - Anomalies Chart](img/img_chart_line_anomalies.png)  
-![Sample - Anomalies Hidden Chart](img/img_chart_line_hide_anomalies.png)  
+[View Full Size](img/img_chart_calendar.png)  
 
 ### Line Charts
 Line charts are one of the most basic of the chart types. They present data
 points with lines connecting each point.  Line charts include a control that 
 is not available with all charts--the ability to control for anomalous
 data points.  
-![Sample - Line Chart](img/img_chart_line.png)
+![Sample - Line Chart](img/img_chart_line.png)  
+[View Full Size](img/img_chart_line.png)  
+[Sample - Anomalies Chart](img/img_chart_line_anomalies.png)  
+[Sample - Anomalies Hidden Chart](img/img_chart_line_hide_anomalies.png)  
 
 ### Matplotlib Parameters
 The Matplotlib Parameters Device a special device type which is not used 
@@ -353,7 +356,8 @@ initial settings.
 ### Multiline Text
 You can use the multiline text device to do precisely that--create a 
 Matplotlib graphic that contains text spread across multiple lines.  
-![Sample - Multiline Chart](img/img_chart_multiline.png)
+![Sample - Multiline Chart](img/img_chart_multiline.png)  
+[View Full Size](img/img_chart_multiline.png)
 
 ### Polar Charts
 Polar charts are used to plot directional data like wind. The charts are 
@@ -365,7 +369,8 @@ necessarily match up. For example, if your last observation for wind speed
 is from an hour ago and your last observation for wind direction is from last 
 week, they plugin is not going to know. You're in charge of keeping your
 observations proximate.  
-![Sample Polar Chart](img/img_chart_wind_rose.png)
+![Sample Polar Chart](img/img_chart_wind_rose.png)  
+[View Full Size](img/img_chart_wind_rose.png)
 
 ### Scatter Charts
 Scatter charts are a lot like line charts, only there's no line connecting
@@ -373,20 +378,23 @@ the various observations. This is a good chart type when there's not a
 direct relationship between two data points (or you don't care about the
 relationship between two data points). For example, scatter charts
 are good for plotting wind direction.  
-![Sample - Scatter Chart](img/img_chart_wind_direction.png).
+![Sample - Scatter Chart](img/img_chart_wind_direction.png)  
+[View Full Size](img/img_chart_wind_direction.png)
 
 ### Weather Forecast Charts
 - *10 Day Forecast Chart*  
 These charts are designed to work directly (and only) with Fantastic Weather 
 Plugin and WUnderground Plugin 10 Day Forecast devices (see below).  
-![Sample - 10 Day Forecast Chart](img/img_chart_10_day_forecast.png)
+![Sample - 10 Day Forecast Chart](img/img_chart_10_day_forecast.png)  
+![View Full Size](img/img_chart_10_day_forecast.png)
 
 - *24 Hour Forecast Chart*  
 These charts are designed to work directly (and only) with Fantastic Weather 
 Plugin and WUnderground Plugin 24 Hour Forecast devices. There is an additional 
 feature for the 24 Hour Forecast device to (optionally) display daylight hours. 
 If enabled, the plot will include shaded areas for daylight hours.  
-![Sample - 24 Hour Forecast Chart](img/img_chart_24_hour_forecast.png)
+![Sample - 24 Hour Forecast Chart](img/img_chart_24_hour_forecast.png)  
+[View Full Size](img/img_chart_24_hour_forecast.png)
 
 Some fields require a valid value or the value 'None'. For example, a 
 custom width value must either be a valid value in pixels or None. A 
@@ -402,7 +410,8 @@ Forecast Composite chart combines standard forecast elements into a single
 and it will adjust its size to accommodate the changes. A special note about 
 the wind vector arrows -- these reflect the direction the wind is blowing (not
 the direction the wind is coming from as is typical for wind data.)  
-![Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)
+![Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)    
+[Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)
 
 ***Important!***  
 Although the Matplotlib Plugin is currently designed to work with the
