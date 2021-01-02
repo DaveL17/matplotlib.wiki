@@ -2,6 +2,7 @@
 [Creating Custom CSV Data](#creating-custom-csv-data)  
 [Using Adjustment Factors](#using-adjustment-factors)  
 [Using Custom Axis Labels](#using-custom-axis-labels)  
+[Using Theme Manager](#using-theme-manager)
 [Using Contextual Charts](#using-contextual-charts)  
 [Apply Theme Action](#apply-theme-action)  
   
