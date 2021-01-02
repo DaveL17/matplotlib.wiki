@@ -59,6 +59,7 @@ it more broadly.
 - *Theme Manager*  
 Selecting the Theme Manager will open a configuration dialog to
 update and manage various settings that affect of your charts will 
-look.
+look. More information on the Theme Manager can be found on the 
+[Tutorials Page](tutorials.md).
   
 ![Theme Manager](img/img_theme_manager.png)

@@ -2,7 +2,7 @@
 [Creating Custom CSV Data](#creating-custom-csv-data)  
 [Using Adjustment Factors](#using-adjustment-factors)  
 [Using Custom Axis Labels](#using-custom-axis-labels)  
-[Using Contextual Chart Control](#using-contextual-charts)  
+[Using Contextual Charts](#using-contextual-charts)  
 [Apply Theme Action](#apply-theme-action)  
   
 ---
@@ -238,6 +238,52 @@ or add units:
 
 ---
 
+### Using Theme Manager  
+The next evolution in how the plugin controls the look and feel of your 
+charts is the Theme Manager. You access the Theme Manager from the plugin's 
+menu items. A configuration dialog will appear that is divided into two 
+sections.
+
+#### Current Theme
+The top section of the configuration dialog contains all the controls related 
+to the visual display of your charts, broken down into several categories.  
+- Color Settings  
+  These settings control the colors of the various elements of your charts.
+- Font Settings  
+  These settings control the type and size of the fonts used in your charts.
+- Other Settings  
+  These settings include such things as grid style, tick size, and line 
+  weight.
+- Transparency Settings  
+  These settings control the transparency of the canvas (the area outside
+  the plot) and the plot area.
+  
+The value of these settings shows the theme currently in effect. That is, 
+the values that are being used to draw your charts ***right now***. These 
+values can change when a new theme is applied.
+
+#### Theme Manager
+The Theme Manager is used to manage various themes used in the plugin. You 
+don't need to create any themes in order to use the plugin. If you would like 
+one, consistent look to your charts, set the settings for the Current Theme 
+and close the dialog.  However, if you would like to maintain multiple 
+themes, then read on.
+
+First, it is ***highly recommended*** that you create a "default" theme--that is, 
+a theme that you will consider to be your most common theme.  You can call it 
+whatever you like (it doesn't have to be "Default"). To do this, set the 
+current theme above and then select the Theme Manager Action "Save". Give your 
+theme a name and then "Execute Action". Repeat these steps to create new 
+themes as needed. When you're done, be sure to select your preferred theme from 
+the list and execute the Apply Action to make it the current theme. 
+
+***NOTE*** 
+actions taken in the Theme Manager are immediate. Selecting "Cancel" will not 
+undue them.  Changes made to the current theme (that are not saved using the 
+Theme Manager) will not be applied until you close the dialog box.
+
+---
+
 ### Using Contextual Charts  
 With a bit of creativity, you can extend the features of the Matplotlib 
 plugin using Indigo. For example, you can change the appearance of a
@@ -257,7 +303,7 @@ runs 24/7. As you can see, the energy usage is fairly constant. If
 something should go wrong with the pump causing it's energy usage to 
 change dramatically, I might want the chart to look different. 
 
-Once the chart settings are where you would like them, create an action 
+Once the chart settings are where you would like them to be, create an action 
 group to control the image creation. Based on your triggers and conditionals, 
 create the following steps:
 - change the Matplotlib theme to your alert theme.
@@ -284,7 +330,7 @@ The "Apply Theme Action" is used to replace the default color
 settings currently in effect. When used, the settings made through 
 the Apply Theme action become the new settings for all charts. Only 
 the settings you change in the action will be changed. Of course, 
-you can (and should) create a Apply Theme action that holds 
+you can (and should) create an Apply Theme action that holds 
 your preferred settings so that you always have the ability to recall 
 them at any time.
 
