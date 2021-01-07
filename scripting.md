@@ -3,7 +3,57 @@
 The bundle identifier for the Matplotlib plugin is:  
 `com.fogbert.indigoplugin.matplotlib`
 
-*Experimental Matplotlib Plugin API*  
+### Redraw a Single Chart Action
+You can invoke the Indigo Action item <kbd>Redraw One Chart</kbd> through a 
+simple Python script:
+
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin.executeAction("refreshAChartAction", 1660127673)
+```
+
+where   
+- <kbd>"refreshAChartAction"</kbd> (action ID - str - required) 
+- <kbd>12345678</kbd> (Device ID - int - required)  
+
+The "Redraw One Chart" action does not require any props, and the 
+dictionary (if provided) will be ignored.
+
+If you receive a `ValueError`, it is likely due to an invalid 
+device ID. If you receive a `InvalidParameter` error, it is likely 
+because you did not include a valid device ID.
+
+### Redraw All Charts Action
+You can invoke the Indigo Action item <kbd>Redraw All Charts</kbd> through a 
+simple Python script:
+
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin.executeAction("action_refresh_the_charts")
+```
+This action does not require any other arguments.
+
+### Apply Theme Action
+You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a 
+simple Python script:
+
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin.executeAction("themeApplyAction", 0, {'targetTheme': 'YOUR THEME NAME HERE'})
+```
+- <kbd>"refreshAChartAction"</kbd> (action ID - str - required) 
+- <kbd>0</kbd> (Device ID - int - required)
+- <kbd>{'targetTheme': `theme name`}</kbd> (props - dict - required
+
+The theme name must be precisely the same as it appears in 
+Theme Manager. If the included theme name does not exist, you 
+will receive a warning message to the Indigo Events log.
+  
+If you receive a `InvalidParameter` error or an `ArgumentError` 
+error, check your call to `executeAction()` to ensure your 
+parameters are correct and in the proper order. 
+
+### Experimental Matplotlib Plugin API  
 The plugin now sports an experimental API that will be expanded over time (and 
 become less experimental over time, too). This can be used by scripters to 
 send data to generate charts. The following is a rudimentary example. All 
@@ -44,7 +94,7 @@ return: 'success' and 'message'.
 - 'message' (unicode string):  
   will be either 'Success' or traceback information.
 
-For help interacting with Matplotlib directly, try the 
+For help in interacting with Matplotlib directly, try the 
 [matplotlib documentation](http://matplotlib.org/contents.html#). 
 
 Note that Apple tends to be several versions behind so there will be things 
