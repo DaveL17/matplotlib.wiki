@@ -25,8 +25,9 @@ where
 - <kbd>"refreshAChartAction"</kbd> (action ID - str - required) 
 - <kbd>12345678</kbd> (Indigo Device ID - int - required)  
 
-The "Redraw One Chart" action does not require any props, and the 
-dictionary (if provided) will be ignored.
+The "Redraw One Chart" action does not require any other props, 
+and (if provided) will either be ignored or Indigo will throw 
+an error.
 
 If you receive a `ValueError`, it is likely due to an invalid 
 device ID. If you receive a `InvalidParameter` error or an 
@@ -58,7 +59,7 @@ plugin.executeAction("themeApplyAction", 0, {'targetTheme': 'YOUR THEME NAME HER
 ```
 - <kbd>"refreshAChartAction"</kbd> (action ID - str - required) 
 - <kbd>0</kbd> (Device ID - int - required)
-- <kbd>{'targetTheme': `theme name`}</kbd> (props - dict - required
+- <kbd>{'targetTheme': `theme name`}</kbd> (props - dict - required)
 
 The theme name must be precisely the same as it appears in 
 Theme Manager. If the included theme name does not exist, you 
