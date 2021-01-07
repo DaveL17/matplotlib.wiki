@@ -18,19 +18,21 @@ simple Python script:
 
 ```python
 plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
-plugin.executeAction("refreshAChartAction", 1660127673)
+plugin.executeAction("refreshAChartAction", 12345678)
 ```
 
 where   
 - <kbd>"refreshAChartAction"</kbd> (action ID - str - required) 
-- <kbd>12345678</kbd> (Device ID - int - required)  
+- <kbd>12345678</kbd> (Indigo Device ID - int - required)  
 
 The "Redraw One Chart" action does not require any props, and the 
 dictionary (if provided) will be ignored.
 
 If you receive a `ValueError`, it is likely due to an invalid 
-device ID. If you receive a `InvalidParameter` error, it is likely 
-because you did not include a valid device ID.
+device ID. If you receive a `InvalidParameter` error or an 
+`ArgumentError` error, it is likely because you did not 
+include a valid device ID (Indigo does not accept device names.) 
+
 
 ---
 
