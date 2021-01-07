@@ -3,7 +3,16 @@
 The bundle identifier for the Matplotlib plugin is:  
 `com.fogbert.indigoplugin.matplotlib`
 
-### Redraw a Single Chart Action
+---
+
+[Redraw One Chart Action](#redraw-one-chart-action)  
+[Redraw All Charts Action](#redraw-all-charts-action)  
+[Apply Theme Action](#apply-theme-action)  
+[Experimental Matplotlib Plugin API](#experimental-matplotlib-plugin-api)  
+
+---
+
+### Redraw One Chart Action
 You can invoke the Indigo Action item <kbd>Redraw One Chart</kbd> through a 
 simple Python script:
 
@@ -23,6 +32,8 @@ If you receive a `ValueError`, it is likely due to an invalid
 device ID. If you receive a `InvalidParameter` error, it is likely 
 because you did not include a valid device ID.
 
+---
+
 ### Redraw All Charts Action
 You can invoke the Indigo Action item <kbd>Redraw All Charts</kbd> through a 
 simple Python script:
@@ -32,6 +43,8 @@ plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("action_refresh_the_charts")
 ```
 This action does not require any other arguments.
+
+---
 
 ### Apply Theme Action
 You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a 
@@ -52,6 +65,8 @@ will receive a warning message to the Indigo Events log.
 If you receive a `InvalidParameter` error or an `ArgumentError` 
 error, check your call to `executeAction()` to ensure your 
 parameters are correct and in the proper order. 
+
+---
 
 ### Experimental Matplotlib Plugin API  
 The plugin now sports an experimental API that will be expanded over time (and 
