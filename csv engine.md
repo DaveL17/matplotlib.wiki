@@ -1,4 +1,3 @@
-### CSV Engine
 | CSV Engine Configuration Dialog |
 |---|
 | ![Configuration](img/img_csvConfig.png) |

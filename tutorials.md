@@ -1,10 +1,11 @@
+[Apply Theme Action](#apply-theme-action)  
 [Color Palettes](#color-palettes)  
 [Creating Custom CSV Data](#creating-custom-csv-data)  
 [Using Adjustment Factors](#using-adjustment-factors)  
-[Using Custom Axis Labels](#using-custom-axis-labels)  
-[Using Theme Manager](#using-theme-manager)
 [Using Contextual Charts](#using-contextual-charts)  
-[Apply Theme Action](#apply-theme-action)  
+[Using Custom Axis Labels](#using-custom-axis-labels)  
+[Using Theme Manager](#using-theme-manager)  
+[Creating Dynamic Radial Bar Charts](#dynamic-radial-bar-chart)  
   
 ---
 
@@ -21,7 +22,7 @@ which is a six digit hex code to reflect the proportion of Red, Green and Blue
 that any color selected using that tool *should* work.  However, it's 
 recommended that you find one method within the tool to set your colors and 
 stick  with that.  Some people prefer to use the Crayon view. I prefer the 'RGB
-Sliders' control and I enter the RGB code into the 'Hex Color #' field.
+Sliders' control where I enter the RGB code into the 'Hex Color #' field.
 
 The RGB hex color code has two digits per color: `#RRGGBB` (the color picker 
 tool takes care of the hashtag bit.) The values for each color are bounded by 
@@ -29,7 +30,7 @@ the numbers 0-9 and A-F. The values range from 0-F with 0 (zero) being no
 color and F being full color. In other words, a red value (the first two 
 digits of RRGGBB) of 00 would mean no red. A red value of FF would mean  full 
 red.  All zeroes (#000000) means no color (black) and all F's (#FFFFFF) means 
-full color (white). Again, there's lot's of information online that explains 
+full color (white). Again, there's lots of information online that explains 
 all this, but I wanted to make sure to explain this small part here because it 
 factors directly into the colors I use and how I pick them.
 
@@ -46,17 +47,17 @@ Note the F's in the values above. These colors are nice and contrasty, but
 you may find that you need more options than this. Then it's a matter of 
 taste, but I like to use the inherent math for balance. Using the range: 
 `0-1-2-3-4-5-6-7-8-9-A-B-C-D-E-F`, there are 16 potential values for each 
-digit. So one of my additional colors is yellow (a combination of red and 
-green) so the yellow color I use is `#FFFF00`. You get the idea.  After that,
+digit. One of my additional colors is yellow (a combination of red and 
+green) -- the yellow color I use is `#FFFF00`. You get the idea.  After that,
 I try to find something discrete steps between two colors.  For example, to get
 orange, I use `#FF7F00`  (full red, "half" green, no blue)--the value 7 is the 
 middle of the green scale 00 through FF. How many combinations are there? A 
-lot. (If memory serves, it's 6 digits with 16 choices or `16^6 = 16,777,216`.
+lot. (If memory serves, it's 6 digits with 16 choices or `16^6 = 16,777,216`.)
 
 Play with the color values in the color picker. While this may seem complex
 at first, it's really quite simple once you get the hang of it. There is a 
 never ending, very "enthusiastic" debate about color selection out there. If 
-you stick to colors that you like, none of that matters.
+you stick with colors you like, none of that matters.
 
 ---
 
@@ -66,7 +67,7 @@ intervals (I have mine set to log every 15 minutes).  However, sometimes
 you may wish to have more granular logging to track the exact times that
 certain events take place or to log every change to a device. This is a
 fairly easy thing to do when you combine the power of Indigo Triggers and
-a little bit of simple Python programming. You do not need to know how to
+a bit of simple Python programming. You do not need to know how to
 program Python to use this method. Note that there are other ways to track
 all changes to a device--including using Indigo's built-in SQL Logger 
 plugin--the benefit of the following method is that *you have a greater 
@@ -171,7 +172,7 @@ the underlying data.
 
 ### Using Custom Axis Labels    
 Matplotlib helpfully tries to set axis ticks and labels for us. 
-However, sometimes, its best guess isn't good enough and you might find 
+However, sometimes, its best guess isn't good enough, so you may find 
 your axis labelled with values like (0, 0, 1, 1, 2, 2). You can often 
 adjust the precision setting of the scale to a finer level and fix that 
 condition. However, you can also elect to use custom labels on the Y 
@@ -195,10 +196,9 @@ the Y axis controls group if it's not already displayed.
 In this instance, we want five marks on the Y axis to represent 
 compass degree direction values of 0, 90, 180, 270, and 360. Add 
 corresponding custom labels int the 'Tick Labels' field. Note that 
-the number of tick labels and the number of tick locations must be 
-equal in order for them to display properly. It's also best for 
-the tick location data to be within the expected range of the data 
-to be charted.  
+the number of tick labels and tick locations must be equal in order for 
+them to display properly. It's also best for the tick location data to 
+be within the expected range of the data to be charted.  
 
 | Label | Location |
 |:---:|:---:|
@@ -210,7 +210,7 @@ to be charted.
 
 You can also use this feature to force your charts to display 
 Y axis values in a preferred way. For example, for a relative 
-humidity chart, you might set the Y axis min/max to be 0 - 100 
+humidity chart, you might set the Y axis min/max to be 0 - 100, 
 but you also might only want four Y axis labels:
 
 | Label | Location |
@@ -301,7 +301,7 @@ refresh frequency to ***MANUAL***.
 
 The pump in this example typically uses about 180 watts of energy and 
 runs 24/7. As you can see, the energy usage is fairly constant. If 
-something should go wrong with the pump causing it's energy usage to 
+something should go wrong with the pump causing its energy usage to 
 change dramatically, I might want the chart to look different. 
 
 Once the chart settings are where you would like them to be, create an action 
@@ -331,7 +331,7 @@ The "Apply Theme Action" is used to replace the default color
 settings currently in effect. When used, the settings made through 
 the Apply Theme action become the new settings for all charts. Only 
 the settings you change in the action will be changed. Of course, 
-you can (and should) create an Apply Theme action that holds 
+you can (and should) create an "Apply Theme" action that holds 
 your preferred settings so that you always have the ability to recall 
 them at any time.
 
@@ -369,3 +369,102 @@ the value of the Indigo system variable <kbd>isDaylight</kbd>
 
 ![Nighttime Chart](img/img_chart_bar_stock_nighttime.png)  
 [View Full Size](img/img_chart_bar_stock_nighttime.png)
+
+---  
+
+### "Dynamic" Radial Bar Chart
+The Radial Bar chart device is a stock (or static) chart type and (like 
+other charts) doesn't automatically change based on changes to the 
+underlying data. However, it is very easy to create a dynamic Radial Bar 
+chart using an Indigo Trigger. 
+
+Create your Radial Bar Chart, and use an Indigo trigger to update the 
+chart whenever the source data value changes.
+
+<kbd>Trigger Criteria</kbd> source data changes.  
+<kbd>Trigger Condition</kbd> Optional.  
+<kbd>Trigger Action</kbd> Refresh One Chart (your Radial chart.)
+
+---
+
+### Creating Cycling Charts
+
+What do I mean by cycling? I mean being able to replace one chart image 
+with another chart image in "real time". This method works really well, 
+but in order to implement it, you'll likely have to do a bit of 
+refactoring if you're already using the plugin. It just might be worth 
+it...
+
+1. Disable all your chart devices (not required, but this will keep log 
+   messages to a minimum.)
+1. Make the location of where your images are saved in the main plugin 
+   preferences to reflect your version of Indigo:  
+
+   <code>/Library/Application Support/Perceptive Automation/Indigo 7.5/IndigoWebServer/images/controls/</code>  
+
+   Note: you may get a warning message when you restart the plugin 
+   that your image save path may not match the current Indigo version. 
+   If your images appear where you want them to, you can ignore 
+   this warning.  
+1. Change the figure save names of your existing charts to account for 
+   the new path. For example, if your save path was (like mine) saving 
+   images to the <kbd>.../static/</kbd> images folder, change the save name of 
+   your exiting chart(s) from <kbd>>save_name.png</kbd> to 
+   <kbd>/static/save_name.png</kbd>. Of course, use your image names in place 
+   of <kbd>save_name</kbd>.
+1. Repeat this process for all your chart devices.
+1. Re-enable your chart devices.
+That's all the refactoring that's required. This change now allows you 
+to choose to save your images to the devices, static, or variables 
+folder on a case by case basis. 
+
+Now on to the "replaceable" image bit. For the purposes of this 
+example, we'll start fresh, but you could refactor existing images to 
+do the same thing. Say you have two items with similar charts that you 
+want to display on one control page and cycle through them rather than 
+displaying them individually--for example, a weather chart at home 
+and at the lake house. 
+
+1. Create your first chart as desired, and make the figure save name to 
+   be something like <kbd>my_chart+.png</kbd>. Make sure to include 
+   the <kbd>+</kbd>. It's important.
+1. Create a duplicate of your first chart, change the save name to 
+   follow the same scheme--in this case, <kbd>my_chart+1.png</kbd> and 
+   change the source to your second source.
+1. Repeat this process for the remaining charts. Since we only have 
+   two, we're done.
+1. Create an Indigo variable called <kbd>image_switcher</kbd> (or whatever), and 
+   set its value to zero.
+1. On your control page, add a new control page item linked to the 
+   <kbd>image_switcher</kbd> variable, select the "as image" option and select 
+   <kbd>my_chart+.png</kbd>. You are actually displaying the variable on the 
+   control page, but you're displaying its value as an image.
+1. Still with the same image selected, select <kbd>Server Actions</kbd>, 
+   <kbd>Script and File Actions</kbd>, <kbd>Execute Script</kbd>.
+1. In the embedded script window, add the following Python Code 
+   (you'll need to adjust it to reflect the number of charts you're 
+   cycling through):
+
+    ```python
+    val = int(indigo.variables['image_switcher'].value)
+    
+    if val == 1:
+        val = 0
+    else:
+        val +=1
+    
+    indigo.variable.updateValue('image_switcher', str(val))
+    ```
+
+That's it. Once your chart images are built, you'll be able to cycle 
+through them by simply tapping (or clicking) on the image in the 
+browser, Indigo Touch, Domotics Pad, etc.
+
+You may not have to take all of these steps depending on how your 
+installation was configured. Also, for the curious, there are 
+variations that you can use--like using button images to cycle the 
+charts (to provide a visual cue that the image can be cycled), or 
+use a timer to change the <kbd>image_switcher</kbd> variable every few 
+seconds and skip the embedded code all together. There may be a 
+slight delay when changing the <kbd>image_switcher</kbd> value externally, 
+but the tap method works instantly.

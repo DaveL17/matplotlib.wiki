@@ -1,4 +1,3 @@
-### Plugin Configuration
 | Plugin Configuration Dialog |
 |:---:|
 | ![Configuration](img/img_pluginConfigDialog.png) |
