@@ -186,7 +186,7 @@ plot four binary sources on one chart. Adding an adjustment
 factor would allow you to shift line up or down by that factor. For 
 example, one binary plot would be plotted on `Y=0` and `y=1` and the 
 second could be plotted on `Y=2` and `Y=3` (by increasing all the 
-observations by 2.) See the [tutorials page](tutorials.md) for a 
+observations by 2.) See the [tutorials page](https://github.com/DaveL17/matplotlib/wiki/tutorials) for a 
 step-by-step example and the [sample charts page](sample%20charts.md).
 
 The following are examples of valid adjustment factors:
@@ -325,7 +325,7 @@ current energy usage as a function of a determined maximum. There is no
 rule beyond the notion that the charted value is a flow value (observation) 
 as a function of a stock value (scale). These are designed to be relatively 
 small charts (say 100 pixels square), but there is no predetermined 
-limit. See the [tutorials page](tutorials.md) for more information.
+limit. See the [tutorials page](https://github.com/DaveL17/matplotlib/wiki/tutorials) for more information.
 
 ![Radial Bar Chart Example](img/img_chart_radial_bar.png)  
 [View Full Size](img/img_chart_radial_bar.png)
