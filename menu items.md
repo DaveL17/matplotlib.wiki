@@ -68,7 +68,7 @@
   Selecting the Theme Manager will open a configuration dialog to
   update and manage various settings that affect of your charts will 
   look. More information on the Theme Manager can be found on the 
-  [Tutorials Page](tutorials.md).
+  [Tutorials Page](https://github.com/DaveL17/matplotlib/wiki/tutorials).
   
   ![Theme Manager](img/img_theme_manager.png)  
   [See full size](img/img_theme_manager.png)

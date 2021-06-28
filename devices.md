@@ -187,7 +187,7 @@ factor would allow you to shift line up or down by that factor. For
 example, one binary plot would be plotted on `Y=0` and `y=1` and the 
 second could be plotted on `Y=2` and `Y=3` (by increasing all the 
 observations by 2.) See the [tutorials page](https://github.com/DaveL17/matplotlib/wiki/tutorials) for a 
-step-by-step example and the [sample charts page](sample%20charts.md).
+step-by-step example and the [sample charts page](https://github.com/DaveL17/matplotlib/wiki/sample_charts).
 
 The following are examples of valid adjustment factors:
 
