@@ -23,6 +23,14 @@ the default location (which is tied to the version of Indigo at the time
 the plugin was installed.) If you retain this default setting, it may 
 become out of sync when Indigo is later updated.
 
+**IMPORTANT:**  If you want to leave a specific control page displayed 
+and always have the freshest version of a chart displayed, it's best to 
+add the image file as a `Refreshing Image URL` control page object. This 
+way, Indigo will reload the image at the frequency you specify in the 
+control page editor. If you choose this approach, it is especially useful 
+to save your images to a location that doesn't change when the Indigo 
+version is updated.
+
 ### Resolution  
 The resolution of the image files (in DPI). The default is 100 and will 
 probably work just fine for most users.
