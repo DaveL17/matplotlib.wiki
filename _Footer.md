@@ -1,3 +1,3 @@
-Copyright DaveL17 2021  
-This plugin is distributed under the MIT license; however the author 
-reserves the right to change the license at any time.
+Copyright DaveL17 2022  
+This plugin is distributed under the MIT license; however the author reserves the right to change the license at any 
+time.
