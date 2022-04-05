@@ -97,7 +97,7 @@ try:
         indigo.server.log(result['message'])
 except Exception as err:
     indigo.server.log(u"Exception occurred: {0}".format(err))
-    
+
 ```
 
   The return is a dictionary that will contain information about the 
