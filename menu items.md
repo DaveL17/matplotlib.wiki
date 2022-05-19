@@ -25,30 +25,38 @@
   Select this option to open the 
   [plugin configuration dialog](https://github.com/DaveL17/matplotlib/wiki/configuration).
 
-### About Matplotlib (version)  
-  Select this option to open this wiki.
+### Show in Plugin Store...  
+  Select this option to open the Indigo Plugin Store to download
+  the latest version of the plugin.
+
+### Copy Plugin ID
+  Select this option to get a copy of the Indigo Plugin Identifier
+  which is `com.fogbert.indigoplugin.matplotlib`.
+
+### About Matplotlib Version...
+  Select this option to navigate to this wiki.
 
 ---
 
-### Disable All Devices  
+### Disable All Plugin Devices  
   Select this option to disable all Matplotlib plugin devices.
 
-### Enable All Devices  
+### Enable All Plugin Devices  
   Select this option to enable all Matplotlib plugin devices.
 
 ---
 
-### About Matplotlib  
+### About Matplotlib...  
   Provides some information about Matplotlib (not the plugin, but the 
   underlying code that does the actual charting work).
 
-### Advanced Settings   
+### Advanced Settings...   
   Select this option to set several items which affect the functionality of 
   the plugin. These options are generally straightforward. See 
   [Advanced settings](https://github.com/DaveL17/matplotlib/wiki/advanced_settings) 
   for more information.
 
-### Redraw Charts Now  
+### Redraw Charts Now...  
   Selecting this option will cause all charts to be redrawn; however, it 
   will not cause a new set of CSV data to be saved to any CSV Engine data 
   elements. This is especially useful while testing new chart formatting 
@@ -58,13 +66,13 @@
 
 ### Save Snapshot to File  
   Selecting this menu item will cause select information about the 
-  plugin to be saved Zto a file for use in debugging the 
-  plugin's operation. The information is written to the user's home 
-  folder. You are in control of this information and whether to share 
-  it. You should inspect it for sensitive information before sharing 
+  plugin to be saved to a file for use in debugging the plugin's 
+  operation. The information is written to the user's home folder. 
+  You are in control of this information and whether to share it. 
+  You should inspect it for sensitive information before sharing 
   it more broadly.
   
-### Theme Manager  
+### Theme Manager...  
   Selecting the Theme Manager will open a configuration dialog to
   update and manage various settings that affect of your charts will 
   look. More information on the Theme Manager can be found on the 

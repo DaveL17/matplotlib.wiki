@@ -2,15 +2,15 @@ Presently, the plugin contains functionality for several charting devices includ
 
 ### Charts:
 [Area](#area-charts)  
-[Bar - Horizontal Stock](#bar-chart-horizontal---stock)  
-[Bar - Radial](#bar-chart-radial)  
 [Bar - Vertical Flow](#bar-chart-vertical---flow)  
 [Bar - Vertical Stock](#bar-chart-vertical---stock)  
+[Bar - Horizontal Stock](#bar-chart-horizontal---stock)  
+[Bar - Radial](#bar-chart-radial)  
 [Battery Health](#battery-health)  
 [Calendar](#calendar-graphics)  
 [Line](#line-charts)  
-[Matplotlib Parameters](#matplotlib-parameters)  
 [Multiline Text](#multiline-text)  
+[Matplotlib Parameters](#matplotlib-parameters)  
 [Polar](#polar-charts)  
 [Scatter](#scatter-charts)  
 [Weather Forecast](#weather-forecast-charts)  

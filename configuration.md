@@ -52,7 +52,7 @@ Chart properties control the look and feel of your charts. In later versions
 of the plugin, chart properties have been moved to the Theme Manager. 
 
 ### Debugging  
-The Matplotlib plugin takes advantage of Indigo 7's enhanced debug logging 
+The Matplotlib plugin takes advantage of Indigo's enhanced debug logging 
 facility. The default for logging is "Warning" which will alert you only to 
 issues that you may want to address (this is the recommended setting if
 everything seems to be running smoothly). Select "Informational Messages" 

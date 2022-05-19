@@ -1,9 +1,7 @@
 Installation is easy. 
 
-[Download and extract the Indigo Plugin file](https://github.com/DaveL17/matplotlib/releases) onto your 
-Indigo server machine. If you are unfamiliar with Github, you should 
-download the ***Latest Release*** and use the file that looks something 
-like: ***matplotlib.indigoPlugin.zip***.  
+[Download and extract the Indigo Plugin file](https://www.indigodomo.com/pluginstore/27/) onto your 
+Indigo server machine.
 
 Double-click the plugin file  and follow the prompts. 
 
