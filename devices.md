@@ -23,8 +23,8 @@ configuration dialog. Most of these settings are available on multiple
 chart types and generally behave in the same way. For illustration, here 
 are the settings for the line chart type.
 
-| Sample Device Configuration |
-|---|  
+| Sample Device Configuration                    |
+|------------------------------------------------|
 | ![Device Configuration](img/img_chartLine.png) |
 
 #### Output Filename  
@@ -444,7 +444,7 @@ the direction the wind is coming from as is typical for wind data.)
 Although the Matplotlib Plugin is currently designed to work with the
 Fantastic Weather Plugin and WUnderground Plugin Forecast devices, 
 the WUnderground Plugin has been fully deprecated and support for the 
-Fantastic Weather Plugin will be dropped in 2021 when Apple 
+Fantastic Weather Plugin will be dropped in 2023 when Apple 
 discontinues the weather API. Therefore, support for weather devices 
 will be removed in a future version of the plugin.
 
