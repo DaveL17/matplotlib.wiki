@@ -104,7 +104,7 @@ except Exception as err:
   success/failure of the API call. Presently, there are two items in the 
   return: 'success' and 'message'. 
 
-  <<kbd>success</kbd> (bool)  
+  <kbd>success</kbd> (bool)  
   can be used to detect whether the call to the plugin was a success.
   <kbd>message</kbd> (unicode string)    
   will be either 'Success' or traceback information.
