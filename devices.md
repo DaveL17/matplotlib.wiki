@@ -197,8 +197,10 @@ The following are examples of valid adjustment factors:
 
 ##### Annotate?
 Annotations will place the value of the data point as a label on 
-the chart (for each observation). Caution - use this setting 
-sparingly as too many annotations make for ugly charts.
+the chart (for each observation). 
+
+> [!CAUTION] 
+> Use this setting sparingly as too many annotations make for ugly charts.
 
 ##### Fill?
 If enabled, the fill control will cause the area under the line 
