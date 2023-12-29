@@ -8,7 +8,7 @@
 [download](https://github.com/DaveL17/matplotlib/releases)  
 [feature requests](https://github.com/DaveL17/matplotlib/wiki/features_and_bugs)  
 [forum](https://forums.indigodomo.com/viewforum.php?f=219)  
-[faqs](https://github.com/DaveL17/matplotlib/wiki/frequently_asked_questions)  
+[frequently asked questions](https://github.com/DaveL17/matplotlib/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/matplotlib/wiki/installation)  
 [menu items](https://github.com/DaveL17/matplotlib/wiki/menu_items)  
 [privacy](https://github.com/DaveL17/matplotlib/wiki/privacy)  
