@@ -1,4 +1,6 @@
-| CSV Engine Configuration Dialog | ---| ![Configuration](img/img_csvConfig.png) |
+| CSV Engine Configuration Dialog |
+|----|
+| ![Configuration](img/img_csvConfig.png) |
 
 CSV Data - Once you set and save your overall plugin settings, the next thing that you might want to do is generate some
 data for your charts. This is done using the plugin's built-in CSV Data Engine device type. To establish your CSV
@@ -64,8 +66,8 @@ formatted as YYYY-MM-DD HH:MM:S.S (standard datetime format: `%Y-%m-%d %H:%M:%S.
 own row.
 
 
-> [!WARNING] Each data file should contain only one data element. In other words, each  item that you plan to chart
-> should have its own unique data source.
+> [!WARNING] 
+> Each data file should contain only one data element. In other words, each  item that you plan to chart should have its own unique data source.
 
 | Sample CSV Data |
 |---|
