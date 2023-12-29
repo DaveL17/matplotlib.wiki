@@ -98,5 +98,5 @@ will be either 'Success' or traceback information.
 
 For help in interacting with Matplotlib directly, try the [matplotlib documentation](http://matplotlib.org/contents.html#). 
 
-Note that Apple tends to be several versions behind so there will be things in the current version of the matplotlib 
-docs that will be unavailable through the plugin.
+> [!NOTE]
+> Earlier versions of the plugin used the copy of Matplotlib installed in the base Apple Python install. These tended to be several versions behind so there might be things in the current version of the matplotlib docs unavailable through the plugin. Newer versions of Indigo now ship with Matplotlib and the plugin will typically be updated to always work with the latest shipping version of Indigo (which may or may not work with prior Indigo versions).
