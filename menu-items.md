@@ -53,7 +53,8 @@ Selecting this option will cause all charts to be redrawn; however, it will not 
 to any CSV Engine data elements. This is especially useful while testing new chart formatting options. You can elect to 
 redraw all charts or skip charts that have their refresh intervals set to manual. 
 
-> [!NOTE] using this feature will not affect the scheduled refresh times of your charts.
+> [!NOTE] 
+> using this feature will not affect the scheduled refresh times of your charts.
 
 ### Save Snapshot to File  
 Selecting this menu item will cause select information about the plugin to be saved to a file for use in debugging the 
