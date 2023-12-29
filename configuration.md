@@ -1,4 +1,6 @@
-| Plugin Configuration Dialog | :---:| ![Configuration](img/img_pluginConfigDialog.png) |
+| Plugin Configuration Dialog |
+| :---:|
+| ![Configuration](img/img_pluginConfigDialog.png) |
 
 ### Save Data Files To  
 This is where the plugin will look for data to chart. The plugin can plot your CSV data or if you choose, the plugin can
