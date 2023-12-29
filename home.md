@@ -31,5 +31,6 @@ overriding emphasis in designing the plugin is simplicity. The instructions in t
 all the settings can be left at their default when you begin. It's probably best to read through all these instructions 
 before getting started.
 
-Note: The Matplotlib plugin does not require Internet access in order to function; however, it does require Internet 
+> [!NOTE]
+> The Matplotlib plugin does not require Internet access in order to function; however, it does require Internet 
 access to check for plugin software updates. These features are not required to use the plugin.
