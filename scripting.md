@@ -11,44 +11,38 @@ The bundle identifier for the Matplotlib plugin is:
 ---
 
 ### Redraw One Chart Action
-  You can invoke the Indigo Action item <kbd>Redraw One Chart</kbd> through a 
-  simple Python script:
+You can invoke the Indigo Action item <kbd>Redraw One Chart</kbd> through a simple Python script:
 
 ```python
 plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("refreshAChartAction", 12345678)
 ```
 
-  where   
-  <kbd>"refreshAChartAction"</kbd> (action ID - str - required)   
-  <kbd>12345678</kbd> (Indigo Device ID - int - required)  
+where   
+<kbd>"refreshAChartAction"</kbd> (action ID - str - required)   
+<kbd>12345678</kbd> (Indigo Device ID - int - required)  
 
-  The "Redraw One Chart" action does not require any other props, 
-  and (if provided) will either be ignored or Indigo will throw 
-  an error.
+The "Redraw One Chart" action does not require any other props, and (if provided) will either be ignored or Indigo will 
+throw an error.
 
-  If you receive a `ValueError`, it is likely due to an invalid 
-  device ID. If you receive a `InvalidParameter` error or an 
-  `ArgumentError` error, it is likely because you did not 
-  include a valid device ID (Indigo does not accept device names.) 
+If you receive a `ValueError`, it is likely due to an invalid device ID. If you receive a `InvalidParameter` error or an 
+`ArgumentError` error, it is likely because you did not include a valid device ID (Indigo does not accept device names.) 
 
 ---
 
 ### Redraw All Charts Action
-  You can invoke the Indigo Action item <kbd>Redraw All Charts</kbd> through a 
-  simple Python script:
+You can invoke the Indigo Action item <kbd>Redraw All Charts</kbd> through a simple Python script:
 
 ```python
 plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("action_refresh_the_charts")
 ```
-  This action does not require any other arguments.
+This action does not require any other arguments.
 
 ---
 
 ### Apply Theme Action
-  You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a 
-  simple Python script:
+You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a simple Python script:
 
 ```python
 plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
@@ -58,27 +52,21 @@ plugin.executeAction("themeApplyAction", 0, {'targetTheme': 'YOUR THEME NAME HER
   <kbd>0</kbd> (Device ID - int - required)  
   <kbd>{'targetTheme': `theme name`}</kbd> (props - dict - required)
 
-  The theme name must be precisely the same as it appears in 
-  Theme Manager. If the included theme name does not exist, you 
-  will receive a warning message to the Indigo Events log.
-  
-  If you receive a `InvalidParameter` error or an `ArgumentError` 
-  error, check your call to `executeAction()` to ensure your 
-  parameters are correct and in the proper order. 
+The theme name must be precisely the same as it appears in Theme Manager. If the included theme name does not exist, you 
+will receive a warning message to the Indigo Events log.
+
+If you receive a `InvalidParameter` error or an `ArgumentError`error, check your call to `executeAction()` to ensure 
+your parameters are correct and in the proper order. 
 
 ---
 
 ### Experimental Matplotlib Plugin API  
-  The plugin now sports an experimental API that will be expanded over time (and 
-  become less experimental over time, too). This can be used by scripters to 
-  send data to generate charts. The following is a rudimentary example. All 
-  payload elements are required; however, you are not required to specify 
-  chart properties through a kwargs element. If you choose not to specify 
-  any kwarg properties, you must still send an empty dictionary. One last 
-  note, the format of the elements is important. The X and Y values must be 
-  presented as lists. The kwargs argument must be presented as a valid 
-  dictionary (as does the entire payload). The path argument is the full 
-  path where you would like the image to be saved.
+The plugin now sports an experimental API that will be expanded over time (and become less experimental over time, too).
+This can be used by scripters to send data to generate charts. The following is a rudimentary example. All payload
+elements are required; however, you are not required to specify chart properties through a kwargs element. If you choose
+not to specify any kwarg properties, you must still send an empty dictionary. One last note, the format of the elements
+is important. The X and Y values must be presented as lists. The kwargs argument must be presented as a valid dictionary
+(as does the entire payload). The path argument is the full path where you would like the image to be saved.
 
 ```python
 matplotlibPlugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
@@ -100,18 +88,15 @@ except Exception as err:
 
 ```
 
-  The return is a dictionary that will contain information about the 
-  success/failure of the API call. Presently, there are two items in the 
-  return: 'success' and 'message'. 
+The return is a dictionary that will contain information about the success/failure of the API call. Presently, there 
+are two items in the return: 'success' and 'message'. 
 
-  <kbd>success</kbd> (bool)  
-  can be used to detect whether the call to the plugin was a success.
-  <kbd>message</kbd> (unicode string)    
-  will be either 'Success' or traceback information.
+<kbd>success</kbd> (bool)  
+can be used to detect whether the call to the plugin was a success.
+<kbd>message</kbd> (unicode string)    
+will be either 'Success' or traceback information.
 
-  For help in interacting with Matplotlib directly, try the 
-  [matplotlib documentation](http://matplotlib.org/contents.html#). 
+For help in interacting with Matplotlib directly, try the [matplotlib documentation](http://matplotlib.org/contents.html#). 
 
-  Note that Apple tends to be several versions behind so there will be things 
-  in the current version of the matplotlib docs that will be unavailable 
-  through the plugin.
+Note that Apple tends to be several versions behind so there will be things in the current version of the matplotlib 
+docs that will be unavailable through the plugin.

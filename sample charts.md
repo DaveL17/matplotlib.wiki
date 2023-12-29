@@ -1,6 +1,5 @@
 ## Common Charts
-Note that GitHub may resize the images below as needed 
-for your browser and resolution. In order to see the image 
+Note that GitHub may resize the images below as needed for your browser and resolution. In order to see the image 
 in its original size, click the "View Full Size" link.
 
 #### Area
