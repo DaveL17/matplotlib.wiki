@@ -27,14 +27,14 @@ FF would mean  full red.  All zeroes (#000000) means no color (black) and all F'
 Again, there's lots of information online that explains all this, but I wanted to make sure to explain this small part
 here because it factors directly into the colors I use and how I pick them.
 
-| Color | Value |
-|:---|:---|
-| Black| `#000000`|
-| Shades of gray: |`#111111` - `#999999`|
-| Red: | `#FF0000`|
-| Green: | `#00FF00`|
-| Blue: | `#0000FF`|
-| White: | `#FFFFFF`|
+| Color           | Value                 |
+|:----------------|:----------------------|
+| Black           | `#000000`             |
+| Shades of gray: | `#111111` - `#999999` |
+| Red:            | `#FF0000`             |
+| Green:          | `#00FF00`             |
+| Blue:           | `#0000FF`             |
+| White:          | `#FFFFFF`             |
 
 Note the F's in the values above. These colors are nice and contrasty, but you may find that you need more options than
 this. Then it's a matter of taste, but I like to use the inherent math for balance. Using the range:
@@ -127,15 +127,15 @@ each other. By applying an adjustment factor to one or more of the lines, we can
 Note that for visual appeal, we have raised the first device off the X axis by adding to its value (+1). In this
 instance, the effect was achieved by applying a simple linear transformation to the data to be charted: 
 
-| Item | Setting |
-|:---:|:---:|
-| Line 1 | + 1 (plots on 1 and 2) |
-| Line 2 | + 3 (plots on 3 and 4) |
-| Line 3 | + 5 (plots on 5 and 6) |
-| Line 4 | + 7 (plots on 7 and 8) |
-| Tick Labels | off,on,off,on,off,on,off,on |
-| Tick Locations | 1,2,3,4,5,6,7,8 |
-|Y Axis Range | 0-9 |  
+|      Item      |           Setting           |
+|:--------------:|:---------------------------:|
+|     Line 1     |   + 1 (plots on 1 and 2)    |
+|     Line 2     |   + 3 (plots on 3 and 4)    |
+|     Line 3     |   + 5 (plots on 5 and 6)    |
+|     Line 4     |   + 7 (plots on 7 and 8)    |
+|  Tick Labels   | off,on,off,on,off,on,off,on |
+| Tick Locations |       1,2,3,4,5,6,7,8       |
+|  Y Axis Range  |             0-9             |  
 
 ![Line Chart with Adjustment](img/img_chart_binary_line.png)  
 [View Full Size](img/img_chart_binary_line.png)
@@ -171,40 +171,40 @@ locations must be equal in order for them to display properly. It's also best fo
 the expected range of the data to be charted.  
 
 | Label | Location |
-|:---:|:---:|
-| N | 360 |
-| W | 270 |
-| S | 180 |
-| E | 90 |
-| N | 0 |
+|:-----:|:--------:|
+|   N   |   360    |
+|   W   |   270    |
+|   S   |   180    |
+|   E   |    90    |
+|   N   |    0     |
 
 You can also use this feature to force your charts to display Y axis values in a preferred way. For example, for a
 relative humidity chart, you might set the Y axis min/max to be 0 - 100, but you also might only want four Y axis
 labels:
 
 | Label | Location |
-|:---:|:---:|
-| 25 | 25 |
-| 50 | 50 |
-| 75 | 75 |
-| 100 | 100 |
+|:-----:|:--------:|
+|  25   |    25    |
+|  50   |    50    |
+|  75   |    75    |
+|  100  |   100    |
 
 Or only three labels:
 
 | Label | Location |
-|:---:|:---:|
-| 25 | 25 |
-| 50 | 50 |
-| 75 | 75 |
+|:-----:|:--------:|
+|  25   |    25    |
+|  50   |    50    |
+|  75   |    75    |
 
 or add units:
 
 | Label | Location |
-|:---:|:---:|
-| 25% | 25 |
-| 50% | 50 |
-| 75% | 75 |
-| 100% | 100 |
+|:-----:|:--------:|
+|  25%  |    25    |
+|  50%  |    50    |
+|  75%  |    75    |
+| 100%  |   100    |
 
 ---
 
@@ -335,18 +335,18 @@ method works really well, but in order to implement it, you'll likely have to do
 using the plugin. It just might be worth it...
 
 1. Disable all your chart devices (not required, but this will keep log messages to a minimum.)
-1. Make the location of where your images are saved in the main plugin preferences to reflect your version of Indigo:  
+2. Make the location of where your images are saved in the main plugin preferences to reflect your version of Indigo:  
 
    <code>/Library/Application Support/Perceptive Automation/Indigo 7.5/IndigoWebServer/images/controls/</code>  
 
    Note: you may get a warning message when you restart the plugin that your image save path may not match the current 
    Indigo version. If your images appear where you want them to, you can ignore this warning.  
-1. Change the figure save names of your existing charts to account for the new path. For example, if your save path was 
+3. Change the figure save names of your existing charts to account for the new path. For example, if your save path was 
    (like mine) saving images to the <kbd>.../static/</kbd> images folder, change the save name of your exiting chart(s) 
    from <kbd>>save_name.png</kbd> to <kbd>/static/save_name.png</kbd>. Of course, use your image names in place of 
    <kbd>save_name</kbd>.
-1. Repeat this process for all your chart devices.
-1. Re-enable your chart devices.
+4. Repeat this process for all your chart devices.
+5. Re-enable your chart devices.
 
 That's all the refactoring that's required. This change now allows you to choose to save your images to the devices, 
 static, or variables folder on a case by case basis. 
@@ -358,28 +358,28 @@ at the lake house.
 
 1. Create your first chart as desired, and make the figure save name to be something like <kbd>my_chart+.png</kbd>. 
    Make sure to include the <kbd>+</kbd>. It's important.
-1. Create a duplicate of your first chart, change the save name to follow the same scheme--in this case, 
+2. Create a duplicate of your first chart, change the save name to follow the same scheme--in this case, 
    <kbd>my_chart+1.png</kbd> and change the source to your second source.
-1. Repeat this process for the remaining charts. Since we only have two, we're done.
-1. Create an Indigo variable called <kbd>image_switcher</kbd> (or whatever), and set its value to zero.
-1. On your control page, add a new control page item linked to the <kbd>image_switcher</kbd> variable, select the "as 
+3. Repeat this process for the remaining charts. Since we only have two, we're done.
+4. Create an Indigo variable called <kbd>image_switcher</kbd> (or whatever), and set its value to zero.
+5. On your control page, add a new control page item linked to the <kbd>image_switcher</kbd> variable, select the "as 
    image" option and select <kbd>my_chart+.png</kbd>. You are actually displaying the variable on the control page, but 
    you're displaying its value as an image.
-1. Still with the same image selected, select <kbd>Server Actions</kbd>, <kbd>Script and File Actions</kbd>, 
+6. Still with the same image selected, select <kbd>Server Actions</kbd>, <kbd>Script and File Actions</kbd>, 
    <kbd>Execute Script</kbd>.
-1. In the embedded script window, add the following Python Code (you'll need to adjust it to reflect the number of 
+7. In the embedded script window, add the following Python Code (you'll need to adjust it to reflect the number of 
    charts you're cycling through):
 
-    ```python
-    val = int(indigo.variables['image_switcher'].value)
-    
-    if val == 1:
-        val = 0
-    else:
-        val +=1
-    
-    indigo.variable.updateValue('image_switcher', str(val))
-    ```
+ ```python
+ val = int(indigo.variables['image_switcher'].value)
+ 
+ if val == 1:
+     val = 0
+ else:
+     val +=1
+ 
+ indigo.variable.updateValue('image_switcher', str(val))
+ ```
 
 That's it. Once your chart images are built, you'll be able to cycle through them by simply tapping (or clicking) on the
 image in the browser, Indigo Touch, Domotics Pad, etc.

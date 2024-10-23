@@ -4,9 +4,9 @@
   to include the following information:
 
   1) What version of the plugin you’re using,
-  1) What version of Indigo you’re using,
-  1) Relevant error message text (be sure to provide the full text of the error you’re seeing), and
-  1) A version of the debug log showing what was happening when the error occurred.
+  2) What version of Indigo you’re using,
+  3) Relevant error message text (be sure to provide the full text of the error you’re seeing), and
+  4) A version of the debug log showing what was happening when the error occurred.
 
   I will do my best to help you use the plugin, but I can only commit to providing support for the plugin itself; I 
   can not commit to providing support for difficulties accessing third-party resources, the accuracy of your data or 

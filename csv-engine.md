@@ -1,5 +1,5 @@
-| CSV Engine Configuration Dialog |
-|----|
+| CSV Engine Configuration Dialog         |
+|-----------------------------------------|
 | ![Configuration](img/img_csvConfig.png) |
 
 CSV Data - Once you set and save your overall plugin settings, the next thing that you might want to do is generate some
@@ -53,7 +53,7 @@ feature, you only need to create one CSV engine device for your entire installat
 data elements, add them using the same procedure and add them to the same CSV Engine device. After you add your data
 elements, it will take some time for the chartable data to be generated. The first observation will be added the next
 time the plugin cycles (which is set in the plugin configuration dialog above). Each time the plugin cycles, it will
-first add a new observation to the data file and then it will build new charts (to ensure the most recent observations
+first add a new observation to the data file, and then it will build new charts (to ensure the most recent observations
 are included in the charts).
 
 If you are successful, the plugin will generate simple CSV data files like the one to the right. The plugin expects a
@@ -69,6 +69,6 @@ own row.
 > [!WARNING] 
 > Each data file should contain only one data element. In other words, each  item that you plan to chart should have its own unique data source.
 
-| Sample CSV Data |
-|---|
+| Sample CSV Data                       |
+|---------------------------------------|
 | ![Configuration](img/img_csvData.png) |

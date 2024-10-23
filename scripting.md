@@ -14,16 +14,17 @@ The bundle identifier for the Matplotlib plugin is:
 You can invoke the Indigo Action item <kbd>Redraw One Chart</kbd> through a simple Python script:
 
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
-plugin.executeAction("refreshAChartAction", 12345678)
+plugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin.executeAction("refreshAChartAction", 12345678, waitUntilDone=True)
 ```
 
 where   
 <kbd>"refreshAChartAction"</kbd> (action ID - str - required)   
 <kbd>12345678</kbd> (Indigo Device ID - int - required)  
+<kbd>"waitUntilDone"</kbd> (bool - required)
 
 The "Redraw One Chart" action does not require any other props, and (if provided) will either be ignored or Indigo will 
-throw an error.
+throw an error. Starting with `v2023.1.0`, this action will honor a `waitUntilDone` prop.
 
 If you receive a `ValueError`, it is likely due to an invalid device ID. If you receive a `InvalidParameter` error or an 
 `ArgumentError` error, it is likely because you did not include a valid device ID (Indigo does not accept device names.) 
@@ -34,7 +35,7 @@ If you receive a `ValueError`, it is likely due to an invalid device ID. If you 
 You can invoke the Indigo Action item <kbd>Redraw All Charts</kbd> through a simple Python script:
 
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("action_refresh_the_charts")
 ```
 This action does not require any other arguments.
@@ -45,7 +46,7 @@ This action does not require any other arguments.
 You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a simple Python script:
 
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
+plugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("themeApplyAction", 0, {'targetTheme': 'YOUR THEME NAME HERE'})
 ```
   <kbd>"refreshAChartAction"</kbd> (action ID - str - required)  

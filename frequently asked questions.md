@@ -6,7 +6,7 @@ version update check--do require Internet access.
 #### I downloaded the latest build of the plugin from the GitHub repo and it broke my system. What gives?
 
 it is highly recommended that you always obtain the latest version of the plugin from the Indigo Plugin Store. GitHub
-builds that have not been officially released will likely contain bugs and they can sometimes be dramatic. There is
+builds that have not been officially released will likely contain bugs, and they can sometimes be dramatic. There is
 every possibility that the latest version on GitHub has not yet been tested and may break your system.
 
 #### My charts don't seem to be updating. What gives?
@@ -36,7 +36,7 @@ v0.7.23.)
 
 #### Polar charts are not being generated.  What gives?
 
-on later versions of Mac OS, Apple shipped versions of Python, Matplotlib and Numpy that contain bugs that don't allow
+on later versions of macOS, Apple shipped versions of Python, Matplotlib and Numpy that contain bugs that don't allow
 for polar plots to be generated. Unfortunately, this is a limitation that can't be overcome by plugin.
 
 #### My bar charts are missing bars on each end of the plot when the value of the bar is zero. What gives?
