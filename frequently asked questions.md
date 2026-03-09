@@ -24,9 +24,9 @@ problem on the user forums or on GitHub.
 
 #### There are minor discrepancies between my CSV refresh limit and the timestamp written to the CSV file.  What gives?
 
-the plugin checks every 15 seconds to see if any CSV Engine devices need updating. This is meant to draw a balance
+the plugin checks every 10 seconds to see if any CSV Engine devices need updating. This is meant to draw a balance
 between timeliness and load on the Indigo server. This means that an individual CSV Engine device might have to wait an
-additional 15 seconds before the update is initiated.
+additional 10 seconds before the update is initiated.
 
 TLDR; also, given that CSV Engine data sources are updated serially (that is, one at a time), this is unavoidable. The
 plugin tries to balance this by using a new timestamp for each CSV device. In other words, if a CSV Engine device has 10

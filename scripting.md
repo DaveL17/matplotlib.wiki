@@ -49,8 +49,8 @@ You can invoke the Indigo Action item <kbd>Apply Theme</kbd> through a simple Py
 plugin = indigo.server.getPlugin("com.fogbert.indigoplugin.matplotlib")
 plugin.executeAction("themeApplyAction", 0, {'targetTheme': 'YOUR THEME NAME HERE'})
 ```
-  <kbd>"refreshAChartAction"</kbd> (action ID - str - required)  
-  <kbd>0</kbd> (Device ID - int - required)  
+  <kbd>"themeApplyAction"</kbd> (action ID - str - required)
+  <kbd>0</kbd> (Device ID - int - required)
   <kbd>{'targetTheme': `theme name`}</kbd> (props - dict - required)
 
 The theme name must be precisely the same as it appears in Theme Manager. If the included theme name does not exist, you 

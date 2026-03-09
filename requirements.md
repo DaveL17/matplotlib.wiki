@@ -4,8 +4,8 @@ The Matplotlib plugin requires system resources that should be available with ba
 |  Resource  | Version                                                                                              |
 |:----------:|------------------------------------------------------------------------------------------------------|
 |   Indigo   | The plugin currently requires Indigo 2022.1+. Legacy versions of the plugin are available on GitHub. |
-|  Internet  | The plugin requires Internet access.                                                                 |                                                              
-| Matplotlib | tested as compatible with v3.8.2 (although older versions *may* work.)                               |
-|   Numpy    | tested as compatible with 1.22.3 (although older versions *may* work.)                               |
+|  Internet  | Not required for normal operation. Internet access is only needed for optional features such as the software update check. |
+| Matplotlib | Current version shipped with Indigo is recommended.                                                  |
+|   Numpy    | Current version shipped with Indigo is recommended.                                                  |
 |   macOS    | High Sierra (10.13) or later. While earlier versions of macOS may work, they are not guaranteed.     |
 |   Python   | The plugin requires Python v3.10.                                                                    |

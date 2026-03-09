@@ -48,10 +48,14 @@ Provides some information about Matplotlib (not the plugin, but the underlying c
 Select this option to set several items which affect the functionality of the plugin. These options are generally 
 straightforward. See [Advanced settings](https://github.com/DaveL17/matplotlib/wiki/advanced_settings) for more information.
 
-### Redraw Charts Now...  
-Selecting this option will cause all charts to be redrawn; however, it will not cause a new set of CSV data to be saved 
-to any CSV Engine data elements. This is especially useful while testing new chart formatting options. You can elect to 
-redraw all charts or skip charts that have their refresh intervals set to manual. 
+### Redraw Charts Now...
+Selecting this option will cause charts to be redrawn; however, it will not cause a new set of CSV data to be saved
+to any CSV Engine data elements. This is especially useful while testing new chart formatting options. There are three
+modes available:
+
+- **Redraw All Charts** — redraws every enabled chart device regardless of its refresh interval setting.
+- **Skip Manual Charts** — redraws all enabled charts except those whose refresh interval is set to manual.
+- **Redraw One Chart** — redraws a single selected chart device.
 
 > [!NOTE] 
 > using this feature will not affect the scheduled refresh times of your charts.

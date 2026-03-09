@@ -1,5 +1,8 @@
-Matplotlib maintains a style sheet which contains the initial settings used when creating charts. You can modify the
-Matplotlib style sheet (located within the plugin package). Note that the plugin necessarily  modifies some of these
-parameters and some of your changes may be overridden. You should only attempt this if you know what you're doing (and
-it's probably best to back up your changes as this file will be overwritten when you install newer versions of the
-plugin).
+The plugin generates a per-device Matplotlib style sheet at render time. Each time a chart is drawn, the plugin writes
+a fresh stylesheet file for that device into the `Stylesheets/` folder, applying the current plugin preferences and
+theme settings. Because the stylesheet is regenerated on every render cycle, any manual edits to these files will be
+overwritten.
+
+To customize chart appearance, use the **Theme Manager** (available from the plugin menu) rather than editing style
+sheet files directly. The Theme Manager provides a supported interface for adjusting colors, fonts, grid styles, and
+other chart properties.

@@ -53,9 +53,11 @@ displays. Fonts are especially sensitive to size depending on the target display
 manage the difference. It is often best to create a chart device for your preferred display, duplicate it, and then
 adjust the font settings for the other display resolution.
 
-#### Display Legend?  
+#### Display Legend?
 Check this box to include a legend in your chart. Note that if you also have X Axis labels (see below) the axis label
-will be suppressed when the legend is turned on (both would try to vie for the same real estate.)
+will be suppressed when the legend is turned on (both would try to vie for the same real estate.) When the legend is
+enabled, a **Legend Columns** setting becomes available to control how many columns the legend entries are arranged
+into (default: 5).
 
 #### Hide Anomalies?  
 This setting will cause certain values to be skipped when drawing the chart. This will not affect the underlying data in
@@ -128,7 +130,7 @@ helpful or visually appealing. Therefore, with this setting you could choose to 
 locations, matplotlib will do its best to place them for you.
 
 #### Line Controls
-The line controls area contains settings for the lines of your chart. Up to six lines can be added to a single chart.
+The line controls area contains settings for the lines of your chart. Up to eight lines can be added to a single chart.
 Each line control area contains the same settings.
 
 ##### Data Source  
@@ -204,10 +206,12 @@ be entered as tuples and separated by commas when there is more than one. For ex
 `(123.4, 'blue')`, `(234.5, 'green')` will cause two horizontal lines to be added to your chart. Single segment entries 
 must still be entered as a tuple (see image).  
   
-##### Substitutions  
-Later versions of the plugin added support for Indigo value substitutions within custom line segment settings. To use 
-value substitutions, use the proper syntax in place of the context shown above. For example, the second line segment 
-above could be re-written as `(123.4, 'blue')`, `('%%v:12345678%%', 'green')` to use the value of an Indigo variable.
+##### Substitutions
+Later versions of the plugin added support for Indigo substitutions within custom line segment settings. To use
+substitutions, use the proper Indigo substitution syntax in place of a literal value. For example, the second line
+segment above could be re-written as `(123.4, 'blue')`, `('%%v:12345678%%', 'green')` to use the value of an Indigo
+variable. All standard Indigo substitution types are supported, including variable substitutions (`%%v:ID%%`), device
+state substitutions (`%%d:ID:stateName%%`), and others as documented in the Indigo scripting guide.
 
 > [!WARNING]
 > There is not a lot of validation done by the plugin on these entries--you are generally responsible for entering them 
@@ -258,7 +262,10 @@ Battery Health devices are linked directly to Indigo in that they will report th
 currently known. When you add a new battery-powered device to Indigo, the chart will be updated to include the new
 device automatically (you must have a configured Battery Health Device created in the plugin.) The color of the bars
 that represent each device can be controlled to display whether a device has reached a "caution" level, or a "warning"
-level based on the percentage of life remaining (there is a default setting of 10 and 5 percent respectively.)   
+level based on the percentage of life remaining (there is a default setting of 10 and 5 percent respectively.)
+
+You can exclude specific devices from the battery health chart by adding their Indigo device IDs to the **Excluded
+Devices** list in the device configuration. Excluded devices will be silently skipped when the chart is generated.
 
 ![Sample - Battery Chart](img/img_chart_battery.png)  
 [View Full Size](img/img_chart_battery.png)
@@ -314,19 +321,18 @@ between two data points). For example, scatter charts are good for plotting wind
 [View Full Size](img/img_chart_wind_direction.png)
 
 ### Weather Forecast Charts
-- *10-Day Forecast Chart*  
-These charts are designed to work directly (and only) with Fantastic Weather Plugin and WUnderground Plugin 10-Day 
-- Forecast devices (see below).  
-  
-![Sample - 10 Day Forecast Chart](img/img_chart_10_day_forecast.png)  
-![View Full Size](img/img_chart_10_day_forecast.png)
+- *10-Day Forecast Chart*
+These charts are designed to work directly (and only) with the Fantastic Weather Plugin forecast devices.
 
-- *24-Hour Forecast Chart*  
-These charts are designed to work directly (and only) with Fantastic Weather Plugin and WUnderground Plugin 24-Hour
-Forecast devices. There is an additional feature for the 24-Hour Forecast device to (optionally) display daylight hours.
-If enabled, the plot will include shaded areas for daylight hours.  
-  
-![Sample - 24 Hour Forecast Chart](img/img_chart_24_hour_forecast.png)  
+![Sample - 10 Day Forecast Chart](img/img_chart_10_day_forecast.png)
+[View Full Size](img/img_chart_10_day_forecast.png)
+
+- *24-Hour Forecast Chart*
+These charts are designed to work directly (and only) with Fantastic Weather Plugin 24-Hour Forecast devices. There is
+an additional feature for the 24-Hour Forecast device to (optionally) display daylight hours. If enabled, the plot will
+include shaded areas for daylight hours.
+
+![Sample - 24 Hour Forecast Chart](img/img_chart_24_hour_forecast.png)
 [View Full Size](img/img_chart_24_hour_forecast.png)
 
 Some fields require a valid value or the value 'None'. For example, a custom width value must either be a valid value in
@@ -334,20 +340,14 @@ pixels or None. A blank will cause an error. If there's a problem, the plugin wi
 things can be blank -- like a title -- because entering 'None' will generate a title 'None'.
 
 ### Weather Forecast Composite Charts
-These charts are designed to work directly (and only) with Fantastic Weather Plugin and WUnderground Plugin daily and
-hourly forecast devices. The Weather Forecast Composite chart combines standard forecast elements into a single
-(composite) chart. Elements can be added or removed from the composite chart, and it will adjust its size to accommodate
-the changes. A special note about the wind vector arrows -- these reflect the direction the wind is blowing (not the
-direction the wind is coming from as is typical for wind data.)  
+These charts are designed to work directly (and only) with Fantastic Weather Plugin daily and hourly forecast devices.
+The Weather Forecast Composite chart combines standard forecast elements into a single (composite) chart. Elements can
+be added or removed from the composite chart, and it will adjust its size to accommodate the changes. A special note
+about the wind vector arrows -- these reflect the direction the wind is blowing (not the direction the wind is coming
+from as is typical for wind data.)
 
-![Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)    
+![Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)
 [Sample - Composite Forecast Chart](img/img_chart_forecast_composite.png)
-
-> [!WARNING]
-> Although the Matplotlib Plugin is currently designed to work with the Fantastic Weather Plugin and WUnderground Plugin
-> Forecast devices, the WUnderground Plugin has been fully deprecated and support for the Fantastic Weather Plugin will 
-> be dropped in 2023 when Apple discontinues the weather API. Therefore, support for weather devices will be removed in 
-> a future version of the plugin.
 
 > [!WARNING]
 > Note that any changes made to the settings for a particular charting device will not be reflected in your charts until
