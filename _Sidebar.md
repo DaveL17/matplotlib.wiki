@@ -17,5 +17,4 @@
 [scripting (API)](https://github.com/DaveL17/matplotlib/wiki/scripting)  
 [style sheets](https://github.com/DaveL17/matplotlib/wiki/style-sheets)  
 [triggers](https://github.com/DaveL17/matplotlib/wiki/triggers)  
-[testimonials](https://github.com/DaveL17/matplotlib/wiki/testimonials)  
 [tutorials](https://github.com/DaveL17/matplotlib/wiki/tutorials)  
